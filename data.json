@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:15:25Z",
+  "generated_at": "2026-11-30T01:48:03Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-11-29T18:10:20Z",
+      "updated_at": "2026-11-30T00:15:26Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "943df0ae0fa11313a61e0601b3a630a3d72367de",
+            "sha": "440ce5079b93932f71c9af432133e70c9ea24e6d",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 33869,
-                "sha": "6b3e94ea745857aa58fddf474512d704a3ee0e28",
+                "sha": "bc90708b17e99f02983f50c1ac57b337ee262020",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -181,6 +181,145 @@
   ],
   "items": [
     {
+      "id": "issue:chengfengsunce/dashboard:40",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "400来电销售类通话自动转发：查通讯录找销售并推送通话内容卡片（设想阶段）",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/40",
+      "updated_at": "2026-11-30T01:47:29Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P2-排期"
+      ],
+      "number": 40,
+      "created_at": "2026-11-30T01:47:29Z",
+      "project_full_name": "400来电调度",
+      "submitter": "赵金桥"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:39",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "北路智慧助手打通氚云发布（服务器无法访问氚云）+ 调研氚云导出",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/39",
+      "updated_at": "2026-11-30T01:47:27Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "P2-排期",
+        "氚云表单"
+      ],
+      "number": 39,
+      "created_at": "2026-11-30T01:47:27Z",
+      "project_full_name": "氚云表单",
+      "submitter": "王远帅"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:38",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "系统巡检项优化：增加防火墙关闭检查 + 系统自动更新关闭检查",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/38",
+      "updated_at": "2026-11-30T01:47:25Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "哨兵巡检",
+        "P1-本周"
+      ],
+      "number": 38,
+      "created_at": "2026-11-30T01:47:25Z",
+      "project_full_name": "哨兵巡检",
+      "submitter": "王远帅"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:37",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "小北行程反馈增强：提醒待分配隐患任务 + 临近未覆盖终端用户@大区售后经理",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/37",
+      "updated_at": "2026-11-30T01:47:22Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P1-本周"
+      ],
+      "number": 37,
+      "created_at": "2026-11-30T01:47:22Z",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "周娟娟"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:36",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "售后知识库同步治理流程改造：价值筛选→格式治理→准确性审核→入库，同步改2-3天一次",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/36",
+      "updated_at": "2026-11-30T01:47:20Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "P1-本周",
+        "智慧助手/知识库"
+      ],
+      "number": 36,
+      "created_at": "2026-11-30T01:47:20Z",
+      "project_full_name": "智慧助手知识库",
+      "submitter": "沙跃庆"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:32",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "售后维护任务最佳派单人员推荐：基于7类条件+特殊时段综合匹配最优处理人员",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/32",
+      "updated_at": "2026-11-30T01:47:04Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 32,
+      "created_at": "2026-11-25T01:17:51Z",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:15",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "哨兵巡检客户名称乱码识别与异常数据手动修改支持",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/15",
+      "updated_at": "2026-11-30T01:47:01Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "哨兵巡检"
+      ],
+      "number": 15,
+      "created_at": "2026-11-20T01:23:40Z",
+      "project_full_name": "哨兵巡检",
+      "submitter": "刘亚红"
+    },
+    {
       "id": "issue:chengfengsunce/dashboard:5",
       "kind": "issue",
       "repo": "dashboard",
@@ -188,7 +327,7 @@
       "repo_url": "https://github.com/chengfengsunce/dashboard",
       "title": "来电识别错误案例排查与匹配规则优化（煤矿误判非煤、定位误判排水/环网等5例）",
       "html_url": "https://github.com/chengfengsunce/dashboard/issues/5",
-      "updated_at": "2026-11-27T02:15:05Z",
+      "updated_at": "2026-11-30T01:46:59Z",
       "state": "open",
       "actor": "chengfengsunce",
       "labels": [
@@ -200,6 +339,46 @@
       "submitter": "周娟娟"
     },
     {
+      "id": "issue:chengfengsunce/dashboard:14",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "出一版直接能扫三天的验证工具 + 15s取值算法排查",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/14",
+      "updated_at": "2026-11-30T01:46:58Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "硬件收敛/数据验证",
+        "P1-本周"
+      ],
+      "number": 14,
+      "created_at": "2026-11-20T01:23:34Z",
+      "project_full_name": "硬件收敛数据验证",
+      "submitter": "周永浩"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:33",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "售后大屏服务类型/维护类型入库优化：关键字自动校正入库 + 明确“格式错误拒绝入库”提示",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/33",
+      "updated_at": "2026-11-30T01:46:56Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P1-本周"
+      ],
+      "number": 33,
+      "created_at": "2026-11-26T00:54:51Z",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "王远帅"
+    },
+    {
       "id": "issue:chengfengsunce/dashboard:34",
       "kind": "issue",
       "repo": "dashboard",
@@ -207,7 +386,7 @@
       "repo_url": "https://github.com/chengfengsunce/dashboard",
       "title": "行程信息减负：工程师只上报到矿/离矿，指挥大屏自动从CBMP拉取匹配填充任务信息",
       "html_url": "https://github.com/chengfengsunce/dashboard/issues/34",
-      "updated_at": "2026-11-27T01:36:59Z",
+      "updated_at": "2026-11-30T01:46:55Z",
       "state": "open",
       "actor": "chengfengsunce",
       "labels": [
@@ -284,26 +463,6 @@
       "actor": "chengfengsunce"
     },
     {
-      "id": "issue:chengfengsunce/dashboard:14",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "出一版直接能扫三天的验证工具 + 15s取值算法排查",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/14",
-      "updated_at": "2026-11-26T00:55:21Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "硬件收敛/数据验证",
-        "P1-本周"
-      ],
-      "number": 14,
-      "created_at": "2026-11-20T01:23:34Z",
-      "project_full_name": "硬件收敛数据验证",
-      "submitter": "周永浩"
-    },
-    {
       "id": "issue:chengfengsunce/dashboard:10",
       "kind": "issue",
       "repo": "dashboard",
@@ -343,26 +502,6 @@
       "submitter": "仲永康"
     },
     {
-      "id": "issue:chengfengsunce/dashboard:33",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "售后大屏服务类型/维护类型入库优化：关键字自动校正入库 + 明确“格式错误拒绝入库”提示",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/33",
-      "updated_at": "2026-11-26T00:54:51Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "售后指挥大屏",
-        "P1-本周"
-      ],
-      "number": 33,
-      "created_at": "2026-11-26T00:54:51Z",
-      "project_full_name": "售后指挥大屏",
-      "submitter": "王远帅"
-    },
-    {
       "id": "issue:chengfengsunce/dashboard:28",
       "kind": "issue",
       "repo": "dashboard",
@@ -379,26 +518,6 @@
       ],
       "number": 28,
       "created_at": "2026-11-24T11:50:15Z",
-      "project_full_name": "chengfengsunce/dashboard",
-      "submitter": "chengfengsunce"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:32",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "售后维护任务最佳派单人员推荐：基于7类条件+特殊时段综合匹配最优处理人员",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/32",
-      "updated_at": "2026-11-25T14:49:29Z",
-      "state": "closed",
-      "actor": "chengfengsunce",
-      "labels": [
-        "来电派单/400调度",
-        "P1-本周"
-      ],
-      "number": 32,
-      "created_at": "2026-11-25T01:17:51Z",
       "project_full_name": "chengfengsunce/dashboard",
       "submitter": "chengfengsunce"
     },
@@ -774,25 +893,6 @@
       "submitter": "赵金桥"
     },
     {
-      "id": "issue:chengfengsunce/dashboard:15",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "哨兵巡检客户名称乱码识别与异常数据手动修改支持",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/15",
-      "updated_at": "2026-11-20T02:41:08Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "哨兵巡检"
-      ],
-      "number": 15,
-      "created_at": "2026-11-20T01:23:40Z",
-      "project_full_name": "哨兵巡检",
-      "submitter": "刘亚红"
-    },
-    {
       "id": "issue:chengfengsunce/dashboard:13",
       "kind": "issue",
       "repo": "dashboard",
@@ -882,9 +982,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 38,
+    "items": 43,
     "commits": 3,
-    "issues": 35,
+    "issues": 40,
     "pull_requests": 0,
     "releases": 0
   }
