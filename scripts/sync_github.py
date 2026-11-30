@@ -129,12 +129,15 @@ def repo_activity(repo: dict) -> list[dict]:
         item["number"] = issue.get("number")
         item["created_at"] = issue.get("created_at")
         metadata = {}
-        header = (issue.get("body") or "").partition("\n")[0].strip()
+        body = issue.get("body") or ""
+        header = body.partition("\n")[0].strip()
         if header.startswith("<!-- dashboard-meta:") and header.endswith(" -->"):
             try:
                 metadata = json.loads(header[len("<!-- dashboard-meta:"):-len(" -->")])
             except (ValueError, TypeError):
                 pass
+            body = body.partition("\n")[2].strip()
+        item["body"] = body
         if not isinstance(metadata, dict):
             metadata = {}
         item["project_full_name"] = metadata.get("project") if isinstance(metadata.get("project"), str) else repo["full_name"]

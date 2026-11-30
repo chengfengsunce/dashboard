@@ -93,6 +93,25 @@
     #submitter-dialog .form-note{line-height:1.6;overflow-wrap:anywhere}
     #submitter-dialog .dialog-actions{flex:none}
     @media(max-width:560px){.edit-submitter{min-height:40px}#submitter-dialog .compose-bottom{flex-wrap:wrap}#submitter-dialog .dialog-actions{margin-left:auto}}
+    .issue-detail-dialog{width:min(720px,calc(100vw - 28px));max-height:calc(100vh - 28px)}
+    .issue-detail-dialog .compose{padding:22px}
+    .detail-title{font-size:15px;line-height:1.6;overflow-wrap:anywhere;white-space:normal}
+    .detail-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0 2px;color:var(--muted);font-size:11px;font-weight:600}
+    .detail-meta .state,.detail-meta .label{font-size:10px}
+    .issue-detail-body{margin-top:12px;font-size:13px;line-height:1.8;overflow-wrap:anywhere}
+    .issue-detail-body h1,.issue-detail-body h2,.issue-detail-body h3,.issue-detail-body h4{margin:16px 0 8px;font-size:14px;line-height:1.5}
+    .issue-detail-body h1{font-size:16px}
+    .issue-detail-body h2{font-size:15px}
+    .issue-detail-body p{margin:8px 0}
+    .issue-detail-body ul,.issue-detail-body ol{margin:8px 0;padding-left:22px;display:grid;gap:4px}
+    .issue-detail-body blockquote{margin:10px 0;padding:8px 12px;border-left:3px solid #c5ccef;border-radius:6px;background:var(--surface);color:#5b6575}
+    .issue-detail-body blockquote p{margin:0}
+    .issue-detail-body code{padding:2px 5px;border-radius:5px;background:#eef1f6;font-family:ui-monospace,Consolas,monospace;font-size:12px}
+    .issue-detail-body hr{margin:14px 0;border:0;border-top:1px solid var(--line)}
+    .issue-detail-body a{color:var(--blue)}
+    .issue-detail-body .detail-empty{color:var(--muted)}
+    .issue-detail-dialog .compose-bottom{align-items:center}
+    @media(max-width:560px){.issue-detail-dialog .compose{padding:17px}.detail-meta{gap:6px}}
     .completion-entry-meta,.batch-entry-result{margin:4px 0 0;color:var(--muted);font-size:11px;line-height:1.5}
     .batch-entry-result:empty{display:none}
     #complete-form .choice{margin-top:16px}
@@ -147,6 +166,14 @@
               <p class="attach-note">截图粘贴后会自动附到公开需求中。</p>
               <div class="compose-bottom"><span id="form-note" class="form-note" role="status"></span><button class="button primary" type="submit">提交需求</button></div>
             </form>
+          </dialog>
+          <dialog id="issue-detail-dialog" class="compose-dialog issue-detail-dialog" aria-labelledby="issue-detail-title">
+            <div class="compose">
+              <div class="compose-top"><span id="issue-detail-title" class="compose-title detail-title"></span><button class="dialog-close" id="close-issue-detail" type="button" aria-label="关闭需求详情">×</button></div>
+              <div class="detail-meta" id="issue-detail-meta"></div>
+              <div class="issue-detail-body" id="issue-detail-body"></div>
+              <div class="compose-bottom"><span class="form-note" role="status"></span><a id="issue-detail-link" class="button" target="_blank" rel="noreferrer">在 GitHub 查看 ↗</a></div>
+            </div>
           </dialog>
           <dialog id="submitter-dialog" class="compose-dialog" aria-labelledby="submitter-dialog-title">
             <form class="compose">
@@ -253,6 +280,51 @@
       try { localStorage.setItem('dashboard-completed-issues', JSON.stringify([...pendingCompletions])); } catch {}
     }
 
+    function renderMarkdown(source) {
+      const lines = String(source || '').replace(/<!--[\s\S]*?-->/g, '').split(/\r?\n/);
+      const out = [];
+      let list = null;
+      const closeList = () => { if (list) { out.push(`</${list}>`); list = null; } };
+      const inline = text => {
+        let value = escapeHtml(text);
+        value = value.replace(/`([^`]+)`/g, '<code>$1</code>');
+        value = value.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+        value = value.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noreferrer">$1</a>');
+        return value;
+      };
+      for (const raw of lines) {
+        const trimmed = raw.trim();
+        if (!trimmed) { closeList(); continue; }
+        const heading = trimmed.match(/^(#{1,4})\s+(.*)$/);
+        if (heading) { closeList(); const level = heading[1].length; out.push(`<h${level}>${inline(heading[2])}</h${level}>`); continue; }
+        if (/^(-{3,}|\*{3,})$/.test(trimmed)) { closeList(); out.push('<hr>'); continue; }
+        const quote = trimmed.match(/^>\s?(.*)$/);
+        if (quote) { closeList(); out.push(`<blockquote><p>${inline(quote[1])}</p></blockquote>`); continue; }
+        const unordered = trimmed.match(/^[-*]\s+(.*)$/);
+        if (unordered) { if (list !== 'ul') { closeList(); out.push('<ul>'); list = 'ul'; } out.push(`<li>${inline(unordered[1])}</li>`); continue; }
+        const ordered = trimmed.match(/^\d+[.)]\s+(.*)$/);
+        if (ordered) { if (list !== 'ol') { closeList(); out.push('<ol>'); list = 'ol'; } out.push(`<li>${inline(ordered[1])}</li>`); continue; }
+        closeList();
+        out.push(`<p>${inline(trimmed)}</p>`);
+      }
+      closeList();
+      return out.join('');
+    }
+
+    const issueDetailDialog = document.getElementById('issue-detail-dialog');
+    function openIssueDetail(key) {
+      const issue = allItems.find(item => item.kind === 'issue' && issueKey(item) === key);
+      if (!issue) return;
+      document.getElementById('issue-detail-title').textContent = issue.title || '未命名需求';
+      const labels = (issue.labels || []).map(label => `<span class="label">${escapeHtml(typeof label === 'string' ? label : label.name)}</span>`).join('');
+      const stateBadge = `<span class="state ${issue.state === 'closed' ? 'closed' : ''}">${issue.state === 'closed' ? '已完成' : '进行中'}</span>`;
+      document.getElementById('issue-detail-meta').innerHTML = [stateBadge, `<span>#${escapeHtml(issueNumber(issue))}</span>`, `<span>${escapeHtml((issue.project_full_name || repository).split('/').pop())}</span>`, `<span>提出人：${escapeHtml(issue.submitter || '未知')}</span>`, `<span>${escapeHtml(formatDate(issue.created_at))}</span>`, labels].join('');
+      document.getElementById('issue-detail-body').innerHTML = issue.body ? renderMarkdown(issue.body) : '<p class="detail-empty">暂无详情描述。需求的补充细节可在 GitHub 的评论区查看。</p>';
+      document.getElementById('issue-detail-link').href = issueUrl(issue);
+      issueDetailDialog.showModal();
+    }
+
+
     let submitterStorage;
     try { submitterStorage = localStorage; } catch {}
     const submitterEditor = createSubmitterEditor({ dialog: document.getElementById('submitter-dialog'), apiBaseUrl: issueApiBaseUrl, storage: submitterStorage,
@@ -269,7 +341,7 @@
       const action = issue.state === 'closed' ? '<span class="issue-completed">已完成</span>' : `<button class="complete-issue" type="button" data-complete-issue="${escapeHtml(issueKey(issue))}" aria-label="完成需求：${escapeHtml(issue.title)}">完成</button>`;
       const key = issueKey(issue);
       const selection = issue.state === 'closed' ? '' : `<input type="checkbox" data-select-issue="${escapeHtml(key)}" aria-label="选择需求：${escapeHtml(issue.title)}" ${selectedIssueKeys.has(key) ? 'checked' : selectedIssueKeys.size >= 10 ? 'disabled' : ''}>`;
-      return `<tr data-issue-key="${escapeHtml(key)}" data-selected="${selectedIssueKeys.has(key)}"><td class="issue-sequence">${selection}<span>${(currentPage - 1) * pageSize + index + 1}</span></td><td><a class="issue-title" href="${escapeHtml(issueUrl(issue))}" title="${escapeHtml(issue.title || '未命名需求')}" target="_blank" rel="noreferrer">${escapeHtml(issue.title || '未命名需求')}</a></td><td title="${escapeHtml(issue.project_full_name)}">${escapeHtml(project)}</td><td><button class="edit-submitter" type="button" data-edit-submitter="${escapeHtml(key)}" title="点击修改提出人" aria-label="修改提出人：${escapeHtml(issue.submitter)}">${escapeHtml(issue.submitter)}</button></td><td title="${escapeHtml(issue.created_at || '时间未知')}">${escapeHtml(formatDate(issue.created_at))}</td><td>${action}</td></tr>`;
+      return `<tr data-issue-key="${escapeHtml(key)}" data-selected="${selectedIssueKeys.has(key)}"><td class="issue-sequence">${selection}<span>${(currentPage - 1) * pageSize + index + 1}</span></td><td><a class="issue-title" href="${escapeHtml(issueUrl(issue))}" data-detail-link="${escapeHtml(key)}" title="点击查看需求详情：${escapeHtml(issue.title || '未命名需求')}" target="_blank" rel="noreferrer">${escapeHtml(issue.title || '未命名需求')}</a></td><td title="${escapeHtml(issue.project_full_name)}">${escapeHtml(project)}</td><td><button class="edit-submitter" type="button" data-edit-submitter="${escapeHtml(key)}" title="点击修改提出人" aria-label="修改提出人：${escapeHtml(issue.submitter)}">${escapeHtml(issue.submitter)}</button></td><td title="${escapeHtml(issue.created_at || '时间未知')}">${escapeHtml(formatDate(issue.created_at))}</td><td>${action}</td></tr>`;
     }
 
     function getIssueProjects() {
@@ -435,11 +507,18 @@
 
     document.getElementById('close-requirement-dialog').addEventListener('click', () => requirementsDialog.close());
     issueList.addEventListener('click', event => {
+      const detailLink = event.target.closest('[data-detail-link]');
+      if (detailLink) {
+        event.preventDefault();
+        openIssueDetail(detailLink.dataset.detailLink);
+        return;
+      }
       const button = event.target.closest('[data-edit-submitter]');
       if (!button) return;
       const issue = allItems.find(item => item.kind === 'issue' && issueKey(item) === button.dataset.editSubmitter);
       if (issue) submitterEditor.open(issue);
     });
+    document.getElementById('close-issue-detail').addEventListener('click', () => issueDetailDialog.close());
     document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
       filter = button.dataset.filter;
       selectedIssueKeys.clear();
