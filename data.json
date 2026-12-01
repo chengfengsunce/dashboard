@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:00:04Z",
+  "generated_at": "2026-12-01T07:11:55Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-11-30T08:51:06Z",
+      "updated_at": "2026-11-30T22:00:05Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "386eca69bf372e03e6ba22cfce0e427013e361b7",
+            "sha": "568ffa2ceffcb6abb724d14465892031aadc2321",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 55662,
-                "sha": "60de6acd5689e9ebe62fc45a124baa270ca27acb",
+                "size": 55162,
+                "sha": "02c44fed17da5f7fafdba4fd888eed87b7b8ec39",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -180,6 +180,129 @@
     }
   ],
   "items": [
+    {
+      "id": "issue:chengfengsunce/dashboard:42",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "12月开发计划对齐：工具库平台 / 知识库同步检验平台 / 400平台（周五向周经理汇报初步架构）",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/42",
+      "updated_at": "2026-12-01T07:11:25Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P1-本周"
+      ],
+      "number": 42,
+      "created_at": "2026-12-01T07:11:25Z",
+      "body": "- **提出人**：王远帅\n- **日期**：2026-11-30（12-01 追加汇报要求）\n- **渠道**：单聊\n- **优先级建议**：P1-本周（有明确周五汇报节点）\n\n## 背景\n王远帅 11-30 要求把 12 月开发计划整理出来，发给领导同步：\n> 一，工具库平台 二，知识库同步检验平台 三，400平台\n\n王远帅追问预计搭建完成时间，赵金桥答复：11 月不停迭代（12 月持续迭代）。\n\n## 需求明细\n1. **工具库平台**：把工具统一收口管理（关联背景：deepscan max 融合版「这周要把工具库拉起来」；DeepScanMini V2.0.1 已发周永浩使用）\n2. **知识库同步检验平台**：与 #36 售后知识库同步治理流程改造衔接（价值筛选→格式治理→准确性审核→入库）\n3. **400平台**：400 调度相关能力平台化（关联 #9 多来源建单、识别解析器优化）\n4. **NAS 文件同步**：已有初步设计思路（王远帅 11-24 曾核对南京同事 NAS 文件同步失败清单，可作为输入场景）\n5. 进展同步：客户画像 2.0（数据采集平台 AI 大模型分析推送指挥大屏）已完成一版（11-30 王远帅确认）\n\n## 明确节点（验收标准）\n- **12-05（周五）前**：输出新平台初步架构与设计思路，与王远帅一起向周经理汇报并征求意见\n- 12 月计划文档发王远帅同步领导\n\n## 边界\n- 各平台详细设计、排期表不在本 issue 内，汇报后再拆 issue",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "王远帅"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:41",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "400调度台大模型测试账号到期切换正式账号：录音解析失败与来电接入中断（12-01事故）",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/41",
+      "updated_at": "2026-12-01T07:11:23Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 41,
+      "created_at": "2026-12-01T07:11:23Z",
+      "body": "- **提出人**：杨家宁（发现）/ 赵金桥（处理）\n- **日期**：2026-12-01\n- **渠道**：群[400电话调度中心]、单聊\n- **优先级建议**：P1-本周（线上事故，已在处理中）\n\n## 背景\n400 调度台之前使用的大模型是一个测试账号，测试账号 11-30 到期（周娟娟 11-30 14:03 提前告知），12-01 切换到正式账号。正式账号有一些配置需要拆开（测试账号反而不需要），切换过程中部分通话转译受到影响。\n\n## 事故时间线（对齐记录）\n1. **12-01 08:44** 杨家宁：400 调度台录音是不是有问题了，有录音没有解析出来 → 原因：大模型测试账号到期\n2. **12-01 10:08** 赵金桥通报：已切换正式账号，部分配置要拆开，可能有些通话转译受到影响，预计中午前陆续恢复稳定\n3. **12-01 13:46** 杨家宁：电话都没有进来（下午来电接入仍未恢复）\n\n## 目标\n1. 排查正式账号切换后来电接入中断问题，恢复 400 来电正常接入与录音解析\n2. 固化测试/正式账号配置差异清单，避免下次账号切换再出配置遗漏\n\n## 验收标准\n- 400 来电正常接入调度台，录音正常解析入库\n- 连续观察至少一个工作日无漏解析、无漏接入\n\n## 边界\n- 大模型账号本身的费用与额度管理不在本 issue 范围",
+      "project_full_name": "400来电调度",
+      "submitter": "杨家宁"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:9",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "其他来源的任务发群里下单功能",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/9",
+      "updated_at": "2026-12-01T07:11:18Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度"
+      ],
+      "number": 9,
+      "created_at": "2026-11-20T01:23:04Z",
+      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-13\n- **渠道**：群[夜间值班排班群]\n- **需求明细**：询问“其他来源的任务发群里下单”功能进度，并确认不需要补充联系部分内容\n- **当前状态**：待明确进度",
+      "project_full_name": "400来电调度",
+      "submitter": "周娟娟"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:5",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "来电识别错误案例排查与匹配规则优化（煤矿误判非煤、定位误判排水/环网等5例）",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/5",
+      "updated_at": "2026-12-01T07:11:16Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度"
+      ],
+      "number": 5,
+      "created_at": "2026-11-20T01:22:38Z",
+      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-18\n- **渠道**：群[400电话调度中心]（群@）\n- **需求明细**：来电系统匹配规则疑问 + 5 个识别错误案例（煤矿识别成非煤、定位识别成排水/环网等）\n- **当前状态**：待排查\n- **优先级**：高（直接影响来电派单准确性）",
+      "project_full_name": "400来电调度",
+      "submitter": "周娟娟"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:10",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "销售部客户信息同步到指挥大屏：新增9个字段及匹配逻辑",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/10",
+      "updated_at": "2026-12-01T07:11:14Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏"
+      ],
+      "number": 10,
+      "created_at": "2026-11-20T01:23:10Z",
+      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-16\n- **渠道**：单聊\n- **需求明细**：销售部客户信息同步到指挥大屏，已给出完整规则——新增上级单位、大区、大区经理、区域、区域经理、销售工程师、属性、矿井类型、直属执法部门 9 个字段及匹配逻辑\n- **当前状态**：进行中\n- **优先级**：核心大需求，工作量最大",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "周娟娟"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:34",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "行程信息减负：工程师只上报到矿/离矿，指挥大屏自动从CBMP拉取匹配填充任务信息",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/34",
+      "updated_at": "2026-12-01T07:11:11Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P1-本周"
+      ],
+      "number": 34,
+      "created_at": "2026-11-26T00:54:53Z",
+      "body": "- **提出人**：王远帅（转达领导想法）\n- **日期**：2026-11-25 09:49-09:56\n- **渠道**：单聊\n- **背景**：指挥大屏↔CBMP已打通。行程信息目前依赖钉钉侧工程师手工填报：终端用户名称、系统名称、任务类型、到矿/离矿时间等；手工填报项多、容易不准，任务类型人工自选容易不全。\n- **需求明细（两条路径）**：\n  1. 工程师只需上报**【到矿、离矿】两个关键节点**；同时间段 CBMP 里本身就有对应的任务数据，由指挥大屏**自动拉取、匹配填充**任务信息（任务编号、任务类型、系统等），减少一线填报工作量；\n  2. 个人 agent 平台做 SKILL，把行程汇报变简单规范。\n- **状态**：王远帅问“你看能实现不”，需评估可行性并回复。\n- **原始关键原话**：“只发一个到矿、离矿、自动向CBMP中获取信息与识别”“不是为了让工程师填写正确，是让工程师操作方便”",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "王远帅"
+    },
     {
       "id": "commit:chengfengsunce/dashboard:82e1d37fdd28",
       "kind": "commit",
@@ -340,26 +463,6 @@
       "submitter": "刘亚红"
     },
     {
-      "id": "issue:chengfengsunce/dashboard:5",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "来电识别错误案例排查与匹配规则优化（煤矿误判非煤、定位误判排水/环网等5例）",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/5",
-      "updated_at": "2026-11-30T01:46:59Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "来电派单/400调度"
-      ],
-      "number": 5,
-      "created_at": "2026-11-20T01:22:38Z",
-      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-18\n- **渠道**：群[400电话调度中心]（群@）\n- **需求明细**：来电系统匹配规则疑问 + 5 个识别错误案例（煤矿识别成非煤、定位识别成排水/环网等）\n- **当前状态**：待排查\n- **优先级**：高（直接影响来电派单准确性）",
-      "project_full_name": "400来电调度",
-      "submitter": "周娟娟"
-    },
-    {
       "id": "issue:chengfengsunce/dashboard:14",
       "kind": "issue",
       "repo": "dashboard",
@@ -398,27 +501,6 @@
       "number": 33,
       "created_at": "2026-11-26T00:54:51Z",
       "body": "- **提出人**：王远帅\n- **日期**：2026-11-25 09:36-09:46\n- **渠道**：单聊\n- **需求核心**：输入不标准导致售后大屏服务类型不显示，要求改为“关键字自动校正 + 明确拒绝入库提示”\n- **需求明细**：\n  1. **关键字自动识别，自动校正入库**：如未写维护类型、写成“售后类型/售后任务”等非标准写法时自动识别校正；\n  2. 无法准确识别时，提示工程师要明确说明拒绝入库，提示文案：**“格式错误，拒绝入库，请按照提示修改后提交”**（当前提示没有明确说明是否拒绝入库）。\n- **决策背景**：非核心字段现为弱校验（此前强校验全部拒绝，一线反馈压力大）；王远帅明确“都有提示了还不会纠正就是工程师的问题，让他们找大区经理”，并指示“按照我的意思修改就行，今天让赵玉帅进行宣贯”。\n- **关联**：与 #12（维护类型误报成售后类型）同属工程师填报规范问题，可一并处理。\n- **原始关键原话**：“关键字自动识别，自动校正入库”“格式错误，拒绝入库，请按照提示修改后提交”",
-      "project_full_name": "售后指挥大屏",
-      "submitter": "王远帅"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:34",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "行程信息减负：工程师只上报到矿/离矿，指挥大屏自动从CBMP拉取匹配填充任务信息",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/34",
-      "updated_at": "2026-11-30T01:46:55Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "售后指挥大屏",
-        "P1-本周"
-      ],
-      "number": 34,
-      "created_at": "2026-11-26T00:54:53Z",
-      "body": "- **提出人**：王远帅（转达领导想法）\n- **日期**：2026-11-25 09:49-09:56\n- **渠道**：单聊\n- **背景**：指挥大屏↔CBMP已打通。行程信息目前依赖钉钉侧工程师手工填报：终端用户名称、系统名称、任务类型、到矿/离矿时间等；手工填报项多、容易不准，任务类型人工自选容易不全。\n- **需求明细（两条路径）**：\n  1. 工程师只需上报**【到矿、离矿】两个关键节点**；同时间段 CBMP 里本身就有对应的任务数据，由指挥大屏**自动拉取、匹配填充**任务信息（任务编号、任务类型、系统等），减少一线填报工作量；\n  2. 个人 agent 平台做 SKILL，把行程汇报变简单规范。\n- **状态**：王远帅问“你看能实现不”，需评估可行性并回复。\n- **原始关键原话**：“只发一个到矿、离矿、自动向CBMP中获取信息与识别”“不是为了让工程师填写正确，是让工程师操作方便”",
       "project_full_name": "售后指挥大屏",
       "submitter": "王远帅"
     },
@@ -476,26 +558,6 @@
       "project_full_name": "400来电调度",
       "submitter": "周娟娟",
       "completion_summary": ""
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:10",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "销售部客户信息同步到指挥大屏：新增9个字段及匹配逻辑",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/10",
-      "updated_at": "2026-11-26T00:55:19Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "售后指挥大屏"
-      ],
-      "number": 10,
-      "created_at": "2026-11-20T01:23:10Z",
-      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-16\n- **渠道**：单聊\n- **需求明细**：销售部客户信息同步到指挥大屏，已给出完整规则——新增上级单位、大区、大区经理、区域、区域经理、销售工程师、属性、矿井类型、直属执法部门 9 个字段及匹配逻辑\n- **当前状态**：进行中\n- **优先级**：核心大需求，工作量最大",
-      "project_full_name": "售后指挥大屏",
-      "submitter": "周娟娟"
     },
     {
       "id": "issue:chengfengsunce/dashboard:35",
@@ -971,26 +1033,6 @@
       "submitter": "周娟娟"
     },
     {
-      "id": "issue:chengfengsunce/dashboard:9",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "其他来源的任务发群里下单功能",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/9",
-      "updated_at": "2026-11-20T02:39:51Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "来电派单/400调度"
-      ],
-      "number": 9,
-      "created_at": "2026-11-20T01:23:04Z",
-      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-13\n- **渠道**：群[夜间值班排班群]\n- **需求明细**：询问“其他来源的任务发群里下单”功能进度，并确认不需要补充联系部分内容\n- **当前状态**：待明确进度",
-      "project_full_name": "400来电调度",
-      "submitter": "周娟娟"
-    },
-    {
       "id": "issue:chengfengsunce/dashboard:8",
       "kind": "issue",
       "repo": "dashboard",
@@ -1024,9 +1066,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 43,
+    "items": 45,
     "commits": 3,
-    "issues": 40,
+    "issues": 42,
     "pull_requests": 0,
     "releases": 0
   }
