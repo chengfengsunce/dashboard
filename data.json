@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:12:35Z",
+  "generated_at": "2026-12-02T01:28:08Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-01T10:41:00Z",
+      "updated_at": "2026-12-01T11:12:36Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "05d127918ab1ae0a96ed4fadd66daf5a61b5e50e",
+            "sha": "a399d1b56b55fda53876b98bfb2b1d9381dccb8d",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 59607,
-                "sha": "744a92c6ac9f899f6106251bd83ac84075382f37",
+                "sha": "89bb1f9458ddca4edb2f79fdeefab2714a00332e",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -181,47 +181,6 @@
   ],
   "items": [
     {
-      "id": "issue:chengfengsunce/dashboard:9",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "其他来源的任务发群里下单功能",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/9",
-      "updated_at": "2026-12-01T11:12:09Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "来电派单/400调度"
-      ],
-      "number": 9,
-      "created_at": "2026-11-20T01:23:04Z",
-      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-13\n- **渠道**：群[夜间值班排班群]\n- **需求明细**：询问“其他来源的任务发群里下单”功能进度，并确认不需要补充联系部分内容\n- **当前状态**：待明确进度",
-      "project_full_name": "400来电调度",
-      "submitter": "周娟娟"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:41",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "400调度台大模型测试账号到期切换正式账号：录音解析失败与来电接入中断（12-01事故）",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/41",
-      "updated_at": "2026-12-01T11:12:08Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "来电派单/400调度",
-        "P1-本周"
-      ],
-      "number": 41,
-      "created_at": "2026-12-01T07:11:23Z",
-      "body": "- **提出人**：杨家宁（发现）/ 赵金桥（处理）\n- **日期**：2026-12-01\n- **渠道**：群[400电话调度中心]、单聊\n- **优先级建议**：P1-本周（线上事故，已在处理中）\n\n## 背景\n400 调度台之前使用的大模型是一个测试账号，测试账号 11-30 到期（周娟娟 11-30 14:03 提前告知），12-01 切换到正式账号。正式账号有一些配置需要拆开（测试账号反而不需要），切换过程中部分通话转译受到影响。\n\n## 事故时间线（对齐记录）\n1. **12-01 08:44** 杨家宁：400 调度台录音是不是有问题了，有录音没有解析出来 → 原因：大模型测试账号到期\n2. **12-01 10:08** 赵金桥通报：已切换正式账号，部分配置要拆开，可能有些通话转译受到影响，预计中午前陆续恢复稳定\n3. **12-01 13:46** 杨家宁：电话都没有进来（下午来电接入仍未恢复）\n\n## 目标\n1. 排查正式账号切换后来电接入中断问题，恢复 400 来电正常接入与录音解析\n2. 固化测试/正式账号配置差异清单，避免下次账号切换再出配置遗漏\n\n## 验收标准\n- 400 来电正常接入调度台，录音正常解析入库\n- 连续观察至少一个工作日无漏解析、无漏接入\n\n## 边界\n- 大模型账号本身的费用与额度管理不在本 issue 范围",
-      "project_full_name": "400来电调度",
-      "submitter": "杨家宁"
-    },
-    {
       "id": "issue:chengfengsunce/dashboard:42",
       "kind": "issue",
       "repo": "dashboard",
@@ -229,7 +188,7 @@
       "repo_url": "https://github.com/chengfengsunce/dashboard",
       "title": "12月开发计划对齐：工具库平台 / 知识库同步检验平台 / 400平台（周五向周经理汇报初步架构）",
       "html_url": "https://github.com/chengfengsunce/dashboard/issues/42",
-      "updated_at": "2026-12-01T07:11:25Z",
+      "updated_at": "2026-12-02T01:27:56Z",
       "state": "open",
       "actor": "chengfengsunce",
       "labels": [
@@ -243,6 +202,47 @@
       "submitter": "王远帅"
     },
     {
+      "id": "issue:chengfengsunce/dashboard:41",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "400调度台大模型测试账号到期切换正式账号：录音解析失败与来电接入中断（12-01事故）",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/41",
+      "updated_at": "2026-12-02T01:27:53Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 41,
+      "created_at": "2026-12-01T07:11:23Z",
+      "body": "- **提出人**：杨家宁（发现）/ 赵金桥（处理）\n- **日期**：2026-12-01\n- **渠道**：群[400电话调度中心]、单聊\n- **优先级建议**：P1-本周（线上事故，已在处理中）\n\n## 背景\n400 调度台之前使用的大模型是一个测试账号，测试账号 11-30 到期（周娟娟 11-30 14:03 提前告知），12-01 切换到正式账号。正式账号有一些配置需要拆开（测试账号反而不需要），切换过程中部分通话转译受到影响。\n\n## 事故时间线（对齐记录）\n1. **12-01 08:44** 杨家宁：400 调度台录音是不是有问题了，有录音没有解析出来 → 原因：大模型测试账号到期\n2. **12-01 10:08** 赵金桥通报：已切换正式账号，部分配置要拆开，可能有些通话转译受到影响，预计中午前陆续恢复稳定\n3. **12-01 13:46** 杨家宁：电话都没有进来（下午来电接入仍未恢复）\n\n## 目标\n1. 排查正式账号切换后来电接入中断问题，恢复 400 来电正常接入与录音解析\n2. 固化测试/正式账号配置差异清单，避免下次账号切换再出配置遗漏\n\n## 验收标准\n- 400 来电正常接入调度台，录音正常解析入库\n- 连续观察至少一个工作日无漏解析、无漏接入\n\n## 边界\n- 大模型账号本身的费用与额度管理不在本 issue 范围",
+      "project_full_name": "400来电调度",
+      "submitter": "杨家宁"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:9",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "其他来源的任务发群里下单功能",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/9",
+      "updated_at": "2026-12-02T01:27:51Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度"
+      ],
+      "number": 9,
+      "created_at": "2026-11-20T01:23:04Z",
+      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-13\n- **渠道**：群[夜间值班排班群]\n- **需求明细**：询问“其他来源的任务发群里下单”功能进度，并确认不需要补充联系部分内容\n- **当前状态**：待明确进度",
+      "project_full_name": "400来电调度",
+      "submitter": "周娟娟"
+    },
+    {
       "id": "issue:chengfengsunce/dashboard:5",
       "kind": "issue",
       "repo": "dashboard",
@@ -250,7 +250,7 @@
       "repo_url": "https://github.com/chengfengsunce/dashboard",
       "title": "来电识别错误案例排查与匹配规则优化（煤矿误判非煤、定位误判排水/环网等5例）",
       "html_url": "https://github.com/chengfengsunce/dashboard/issues/5",
-      "updated_at": "2026-12-01T07:11:16Z",
+      "updated_at": "2026-12-02T01:27:49Z",
       "state": "open",
       "actor": "chengfengsunce",
       "labels": [
@@ -260,6 +260,27 @@
       "created_at": "2026-11-20T01:22:38Z",
       "body": "- **提出人**：周娟娟\n- **日期**：2026-11-18\n- **渠道**：群[400电话调度中心]（群@）\n- **需求明细**：来电系统匹配规则疑问 + 5 个识别错误案例（煤矿识别成非煤、定位识别成排水/环网等）\n- **当前状态**：待排查\n- **优先级**：高（直接影响来电派单准确性）",
       "project_full_name": "400来电调度",
+      "submitter": "周娟娟"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:43",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "客户/服务数据新增\"服务主体\"字段：区分北路服务与合作方（贴牌）服务",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/43",
+      "updated_at": "2026-12-02T01:27:13Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P2-排期"
+      ],
+      "number": 43,
+      "created_at": "2026-12-02T01:27:13Z",
+      "body": "- **提出人**：周娟娟\n- **日期**：2026-12-01\n- **渠道**：单聊\n- **需求核心**：客户/服务数据增加一个\"服务主体\"字段，区分是北路服务还是合作方服务\n- **需求明细**：部分客户配套提供的产品实际是贴牌合作方铭牌（如恒达智控），服务主体应为恒达智控而非北路。该字段影响服务统计口径（服务主体归属），需与客户字段体系打通。\n- **原始关键原话**：\"需要再加一个字段，服务主体，区分是北路服务还是合作方服务……服务的主体是恒达智控\"\n- **关联**：与 #10（销售部客户信息同步的9个字段）同属客户数据字段体系，但\"服务主体\"为独立的新维度（品牌/OEM归属），不属于那9个字段\n- **当前状态**：待排期",
+      "project_full_name": "售后指挥大屏",
       "submitter": "周娟娟"
     },
     {
@@ -503,17 +524,6 @@
       "body": "- **提出人**：王远帅\n- **日期**：2026-11-25 09:36-09:46\n- **渠道**：单聊\n- **需求核心**：输入不标准导致售后大屏服务类型不显示，要求改为“关键字自动校正 + 明确拒绝入库提示”\n- **需求明细**：\n  1. **关键字自动识别，自动校正入库**：如未写维护类型、写成“售后类型/售后任务”等非标准写法时自动识别校正；\n  2. 无法准确识别时，提示工程师要明确说明拒绝入库，提示文案：**“格式错误，拒绝入库，请按照提示修改后提交”**（当前提示没有明确说明是否拒绝入库）。\n- **决策背景**：非核心字段现为弱校验（此前强校验全部拒绝，一线反馈压力大）；王远帅明确“都有提示了还不会纠正就是工程师的问题，让他们找大区经理”，并指示“按照我的意思修改就行，今天让赵玉帅进行宣贯”。\n- **关联**：与 #12（维护类型误报成售后类型）同属工程师填报规范问题，可一并处理。\n- **原始关键原话**：“关键字自动识别，自动校正入库”“格式错误，拒绝入库，请按照提示修改后提交”",
       "project_full_name": "售后指挥大屏",
       "submitter": "王远帅"
-    },
-    {
-      "id": "commit:chengfengsunce/dashboard:a04c3ff3295c",
-      "kind": "commit",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "feat: 支持在需求列表修改提出人",
-      "html_url": "https://github.com/chengfengsunce/dashboard/commit/a04c3ff3295c3f6b5e8321f7f612f43447ea384b",
-      "updated_at": "2026-11-27T01:30:36Z",
-      "actor": "chengfengsunce"
     },
     {
       "id": "issue:chengfengsunce/dashboard:7",
@@ -1067,8 +1077,8 @@
   "stats": {
     "repositories": 3,
     "items": 45,
-    "commits": 3,
-    "issues": 42,
+    "commits": 2,
+    "issues": 43,
     "pull_requests": 0,
     "releases": 0
   }
