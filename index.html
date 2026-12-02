@@ -111,6 +111,7 @@
     .issue-detail-body a{color:var(--blue)}
     .issue-detail-body .detail-empty{color:var(--muted)}
     .issue-detail-dialog .compose-bottom{align-items:center}
+    .issue-detail-dialog .form-note.success{color:var(--green)}
     @media(max-width:560px){.issue-detail-dialog .compose{padding:17px}.detail-meta{gap:6px}}
     .completion-entry-meta,.batch-entry-result{margin:4px 0 0;color:var(--muted);font-size:11px;line-height:1.5}
     .batch-entry-result:empty{display:none}
@@ -172,7 +173,7 @@
               <div class="compose-top"><span id="issue-detail-title" class="compose-title detail-title"></span><button class="dialog-close" id="close-issue-detail" type="button" aria-label="关闭需求详情">×</button></div>
               <div class="detail-meta" id="issue-detail-meta"></div>
               <div class="issue-detail-body" id="issue-detail-body"></div>
-              <div class="compose-bottom"><span class="form-note" role="status"></span><a id="issue-detail-link" class="button" target="_blank" rel="noreferrer">在 GitHub 查看 ↗</a></div>
+              <div class="compose-bottom"><span id="issue-detail-copy-status" class="form-note" role="status"></span><button id="copy-issue-detail" class="button" type="button">复制需求</button></div>
             </div>
           </dialog>
           <dialog id="submitter-dialog" class="compose-dialog" aria-labelledby="submitter-dialog-title">
@@ -312,6 +313,63 @@
     }
 
     const issueDetailDialog = document.getElementById('issue-detail-dialog');
+    let issueDetailText = '';
+
+    function formatIssueForCopy(issue) {
+      const labels = (issue.labels || []).map(label => typeof label === 'string' ? label : label.name).filter(Boolean);
+      const body = String(issue.body || '').replace(/^\s*<!-- dashboard-meta:[\s\S]*?-->\s*/, '').trim();
+      return [
+        issue.title || '未命名需求',
+        '',
+        `需求编号：#${issueNumber(issue)}`,
+        `状态：${issue.state === 'closed' ? '已完成' : '进行中'}`,
+        `所属项目：${(issue.project_full_name || repository).split('/').pop()}`,
+        `提出人：${issue.submitter || '未知'}`,
+        `创建时间：${formatDate(issue.created_at)}`,
+        ...(labels.length ? [`标签：${labels.join('、')}`] : []),
+        '',
+        body || '暂无详情描述。',
+      ].join('\n');
+    }
+
+    async function copyIssueDetail() {
+      const text = issueDetailText;
+      if (!text) return;
+      const button = document.getElementById('copy-issue-detail');
+      const status = document.getElementById('issue-detail-copy-status');
+      const focusedElement = document.activeElement;
+      button.disabled = true;
+      status.classList.remove('success');
+      status.textContent = '';
+      try {
+        try {
+          if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
+          await navigator.clipboard.writeText(text);
+        } catch {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.readOnly = true;
+          textarea.style.cssText = 'position:fixed;left:-9999px;top:0';
+          issueDetailDialog.append(textarea);
+          try {
+            textarea.select();
+            if (!document.execCommand('copy')) throw new Error('Copy failed');
+          } finally {
+            textarea.remove();
+          }
+        }
+        if (issueDetailText === text) {
+          status.classList.add('success');
+          status.textContent = '完整需求已复制，可直接粘贴。';
+        }
+      } catch {
+        if (issueDetailText === text) status.textContent = '复制失败，请允许浏览器访问剪贴板后重试。';
+      } finally {
+        button.disabled = false;
+        if (issueDetailDialog.open && issueDetailText === text) focusedElement?.focus({preventScroll:true});
+      }
+    }
+
     function openIssueDetail(key) {
       const issue = allItems.find(item => item.kind === 'issue' && issueKey(item) === key);
       if (!issue) return;
@@ -320,7 +378,8 @@
       const stateBadge = `<span class="state ${issue.state === 'closed' ? 'closed' : ''}">${issue.state === 'closed' ? '已完成' : '进行中'}</span>`;
       document.getElementById('issue-detail-meta').innerHTML = [stateBadge, `<span>#${escapeHtml(issueNumber(issue))}</span>`, `<span>${escapeHtml((issue.project_full_name || repository).split('/').pop())}</span>`, `<span>提出人：${escapeHtml(issue.submitter || '未知')}</span>`, `<span>${escapeHtml(formatDate(issue.created_at))}</span>`, labels].join('');
       document.getElementById('issue-detail-body').innerHTML = issue.body ? renderMarkdown(issue.body) : '<p class="detail-empty">暂无详情描述。需求的补充细节可在 GitHub 的评论区查看。</p>';
-      document.getElementById('issue-detail-link').href = issueUrl(issue);
+      issueDetailText = formatIssueForCopy(issue);
+      document.getElementById('issue-detail-copy-status').textContent = '';
       issueDetailDialog.showModal();
     }
 
@@ -519,6 +578,7 @@
       if (issue) submitterEditor.open(issue);
     });
     document.getElementById('close-issue-detail').addEventListener('click', () => issueDetailDialog.close());
+    document.getElementById('copy-issue-detail').addEventListener('click', copyIssueDetail);
     document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
       filter = button.dataset.filter;
       selectedIssueKeys.clear();
