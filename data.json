@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:32:24Z",
+  "generated_at": "2026-12-02T01:47:20Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-02T01:28:09Z",
+      "updated_at": "2026-12-02T01:32:25Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "ea80e57a17a3253d58c33044d8249f258f267c2a",
+            "sha": "704cb11767f710d6fd485af254f226619b3701d5",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 60697,
-                "sha": "d9dbda690ae461fcea50a2b021e917c9eba2eb21",
+                "size": 62007,
+                "sha": "619f7b7e781109add7e4f8d5bdbd605deeef7876",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -181,25 +181,46 @@
   ],
   "items": [
     {
-      "id": "issue:chengfengsunce/dashboard:41",
+      "id": "issue:chengfengsunce/dashboard:36",
       "kind": "issue",
       "repo": "dashboard",
       "repo_full_name": "chengfengsunce/dashboard",
       "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "400调度台大模型测试账号到期切换正式账号：录音解析失败与来电接入中断（12-01事故）",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/41",
-      "updated_at": "2026-12-02T01:32:11Z",
+      "title": "售后知识库同步治理流程改造：价值筛选→格式治理→准确性审核→入库，同步改2-3天一次",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/36",
+      "updated_at": "2026-12-02T01:47:09Z",
       "state": "open",
       "actor": "chengfengsunce",
       "labels": [
-        "来电派单/400调度",
-        "P1-本周"
+        "P1-本周",
+        "智慧助手/知识库"
       ],
-      "number": 41,
-      "created_at": "2026-12-01T07:11:23Z",
-      "body": "- **提出人**：杨家宁（发现）/ 赵金桥（处理）\n- **日期**：2026-12-01\n- **渠道**：群[400电话调度中心]、单聊\n- **优先级建议**：P1-本周（线上事故，已在处理中）\n\n## 背景\n400 调度台之前使用的大模型是一个测试账号，测试账号 11-30 到期（周娟娟 11-30 14:03 提前告知），12-01 切换到正式账号。正式账号有一些配置需要拆开（测试账号反而不需要），切换过程中部分通话转译受到影响。\n\n## 事故时间线（对齐记录）\n1. **12-01 08:44** 杨家宁：400 调度台录音是不是有问题了，有录音没有解析出来 → 原因：大模型测试账号到期\n2. **12-01 10:08** 赵金桥通报：已切换正式账号，部分配置要拆开，可能有些通话转译受到影响，预计中午前陆续恢复稳定\n3. **12-01 13:46** 杨家宁：电话都没有进来（下午来电接入仍未恢复）\n\n## 目标\n1. 排查正式账号切换后来电接入中断问题，恢复 400 来电正常接入与录音解析\n2. 固化测试/正式账号配置差异清单，避免下次账号切换再出配置遗漏\n\n## 验收标准\n- 400 来电正常接入调度台，录音正常解析入库\n- 连续观察至少一个工作日无漏解析、无漏接入\n\n## 边界\n- 大模型账号本身的费用与额度管理不在本 issue 范围",
-      "project_full_name": "400来电调度",
-      "submitter": "杨家宁"
+      "number": 36,
+      "created_at": "2026-11-30T01:47:20Z",
+      "body": "- **提出人**：沙跃庆\n- **日期**：2026-11-26\n- **渠道**：群[沙跃庆,王润,赵金桥]\n- **优先级建议**：P1-本周（提出人明确：如果维持现状，最多再撑 6 个月）\n\n## 背景\n北路智慧助手 Pro 对应的知识库，无差别自动同步 A 数据源（NAS，实时更新），已出现性能和空间问题，检索效果越来越差。\n\n## 需求：同步流程改为四层\n1. **价值筛选**（AI 自动，skill 实现，预设规则）：过滤无价值文件\n2. **格式治理**（AI 自动，skill 实现）：处理有价值但大量空行、格式混乱的文件\n3. **内容准确性审核**（AI skill 抽检 + 人工）：重点文件（如现场问题处理类）筛查明显前后不对应、只说问题不说解决方案的内容\n4. **入库**\n\n## 数据源定位\n- A 是目前数据源（实时更新）\n- B 是唯一可信源（知识库运维过程产物，不对外，不能放权任意修改）\n\n## 同步频率\n牺牲实时性保准确性和可靠性：放弃分钟级，改为 2-3 天同步一次。\n\n## 待讨论\n- 如何保证人工审核本身是可靠的？\n- 治理控制机制怎么把控？（沙跃庆：内容准确性依赖人时，需在更前面的环节进行约束）",
+      "project_full_name": "智慧助手知识库",
+      "submitter": "沙跃庆"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:45",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "知识库同步治理落地：优先实现AI自动价值筛选+格式治理两个skill（需求负责人：王远帅）",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/45",
+      "updated_at": "2026-12-02T01:46:53Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "P1-本周",
+        "智慧助手/知识库"
+      ],
+      "number": 45,
+      "created_at": "2026-12-02T01:46:53Z",
+      "body": "- **需求负责人**：王远帅\n- **需求人/来源**：赵金桥指定上板（讨论发起：沙跃庆，2026-11-26 群会）\n- **渠道**：群[沙跃庆,王润,赵金桥]\n- **优先级**：P1-本周（现状无治理最多再撑6个月）\n- **关联**：原始需求记录见 #36（提出人沙跃庆），本条为其落地推进拆解\n\n## 要实现的落地项\n1. **skill① 价值筛选**（AI 自动，预设规则）：过滤无价值文件\n2. **skill② 格式治理**（AI 自动）：处理有价值但大量空行、格式混乱的文件\n3. **skill③ 准确性审核抽检**：对重点文件（如现场问题处理类）抽检明显前后不对应、只说问题不说解决方案的内容\n4. **同步频率改造**：A 数据源同步从实时改为 2-3 天一次\n\n## 架构约束\n- A = 现有数据源（实时更新）；B = 知识库运维过程产物、不对外、唯一可信源，不能放权任意修改\n- 沙跃庆明确：**优先把 AI 能自动做的两步先做了**\n\n## 待讨论（需王远帅参与）\n- 如何保证人工审核本身是可靠的\n- 治理控制机制怎么把控\n- 参考文档：《售后知识库_文件解析方案对照表(1).xlsx》（群内已发）",
+      "project_full_name": "智慧助手知识库",
+      "submitter": "王远帅"
     },
     {
       "id": "issue:chengfengsunce/dashboard:44",
@@ -209,8 +230,8 @@
       "repo_url": "https://github.com/chengfengsunce/dashboard",
       "title": "DeepScanMini 路径过长导致扫描报错：V2.0.1 已修复，待现场验证闭环",
       "html_url": "https://github.com/chengfengsunce/dashboard/issues/44",
-      "updated_at": "2026-12-02T01:31:55Z",
-      "state": "open",
+      "updated_at": "2026-12-02T01:40:23Z",
+      "state": "closed",
       "actor": "chengfengsunce",
       "labels": [
         "P2-排期",
@@ -220,7 +241,30 @@
       "created_at": "2026-12-02T01:31:55Z",
       "body": "- **提出人**：周永浩\n- **日期**：2026-12-01\n- **渠道**：单聊\n- **缺陷核心**：DeepScanMini 扫描器因生成路径过长导致报错（scan-error.log），与此前报错不同\n- **处理进展**：赵金桥定位为路径过长问题，12-01 09:59 已发 DeepScanMiniV2.0.1.exe；周永浩已将程序放 D 盘根目录、用短目录名（21）直接运行\n- **原始关键原话**：\"不一样的报错，你看看\"；\"路径太长了，等会儿给你一版本\"\n- **当前状态**：已发修复版，待现场验证闭环",
       "project_full_name": "方向质量扫描器",
-      "submitter": "周永浩"
+      "submitter": "周永浩",
+      "completion_summary": ""
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:41",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "400调度台大模型测试账号到期切换正式账号：录音解析失败与来电接入中断（12-01事故）",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/41",
+      "updated_at": "2026-12-02T01:40:11Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 41,
+      "created_at": "2026-12-01T07:11:23Z",
+      "body": "- **提出人**：杨家宁（发现）/ 赵金桥（处理）\n- **日期**：2026-12-01\n- **渠道**：群[400电话调度中心]、单聊\n- **优先级建议**：P1-本周（线上事故，已在处理中）\n\n## 背景\n400 调度台之前使用的大模型是一个测试账号，测试账号 11-30 到期（周娟娟 11-30 14:03 提前告知），12-01 切换到正式账号。正式账号有一些配置需要拆开（测试账号反而不需要），切换过程中部分通话转译受到影响。\n\n## 事故时间线（对齐记录）\n1. **12-01 08:44** 杨家宁：400 调度台录音是不是有问题了，有录音没有解析出来 → 原因：大模型测试账号到期\n2. **12-01 10:08** 赵金桥通报：已切换正式账号，部分配置要拆开，可能有些通话转译受到影响，预计中午前陆续恢复稳定\n3. **12-01 13:46** 杨家宁：电话都没有进来（下午来电接入仍未恢复）\n\n## 目标\n1. 排查正式账号切换后来电接入中断问题，恢复 400 来电正常接入与录音解析\n2. 固化测试/正式账号配置差异清单，避免下次账号切换再出配置遗漏\n\n## 验收标准\n- 400 来电正常接入调度台，录音正常解析入库\n- 连续观察至少一个工作日无漏解析、无漏接入\n\n## 边界\n- 大模型账号本身的费用与额度管理不在本 issue 范围",
+      "project_full_name": "400来电调度",
+      "submitter": "杨家宁",
+      "completion_summary": ""
     },
     {
       "id": "issue:chengfengsunce/dashboard:42",
@@ -441,27 +485,6 @@
       "body": "- **提出人**：周娟娟\n- **日期**：2026-11-27\n- **渠道**：单聊\n- **优先级建议**：P1-本周\n\n## 需求\n工程师 @小北 发行程后，小北的反馈中增加两项提醒：\n\n1. 同一终端用户下，**隐患任务分配中「待分配」的隐患任务**提醒\n2. 距离此终端用户**较近的、未被覆盖的终端用户**清单，并 @大区售后经理 提醒进行任务安排\n\n## 原话\n> 工程师@小北发行程后，小北可以反馈出来同一终端用户中：1.隐患任务分配中待分配的隐患任务，2。距离此终端用户中距离近的未覆盖的终端用户来@大区售后经理来提醒进行任务安排。",
       "project_full_name": "售后指挥大屏",
       "submitter": "周娟娟"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:36",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "售后知识库同步治理流程改造：价值筛选→格式治理→准确性审核→入库，同步改2-3天一次",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/36",
-      "updated_at": "2026-11-30T01:47:20Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "P1-本周",
-        "智慧助手/知识库"
-      ],
-      "number": 36,
-      "created_at": "2026-11-30T01:47:20Z",
-      "body": "- **提出人**：沙跃庆\n- **日期**：2026-11-26\n- **渠道**：群[沙跃庆,王润,赵金桥]\n- **优先级建议**：P1-本周（提出人明确：如果维持现状，最多再撑 6 个月）\n\n## 背景\n北路智慧助手 Pro 对应的知识库，无差别自动同步 A 数据源（NAS，实时更新），已出现性能和空间问题，检索效果越来越差。\n\n## 需求：同步流程改为四层\n1. **价值筛选**（AI 自动，skill 实现，预设规则）：过滤无价值文件\n2. **格式治理**（AI 自动，skill 实现）：处理有价值但大量空行、格式混乱的文件\n3. **内容准确性审核**（AI skill 抽检 + 人工）：重点文件（如现场问题处理类）筛查明显前后不对应、只说问题不说解决方案的内容\n4. **入库**\n\n## 数据源定位\n- A 是目前数据源（实时更新）\n- B 是唯一可信源（知识库运维过程产物，不对外，不能放权任意修改）\n\n## 同步频率\n牺牲实时性保准确性和可靠性：放弃分钟级，改为 2-3 天同步一次。\n\n## 待讨论\n- 如何保证人工审核本身是可靠的？\n- 治理控制机制怎么把控？（沙跃庆：内容准确性依赖人时，需在更前面的环节进行约束）",
-      "project_full_name": "智慧助手知识库",
-      "submitter": "沙跃庆"
     },
     {
       "id": "issue:chengfengsunce/dashboard:32",
@@ -1097,9 +1120,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 46,
+    "items": 47,
     "commits": 2,
-    "issues": 44,
+    "issues": 45,
     "pull_requests": 0,
     "releases": 0
   }
