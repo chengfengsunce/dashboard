@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:16:12Z",
+  "generated_at": "2026-12-02T02:38:56Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-02T01:47:21Z",
+      "updated_at": "2026-12-02T02:38:44Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "e9a4c38ec32fdaca242aa9c9cf82cd8ce56c6cba",
+            "sha": "63e01bab7dabcecfe702c73bc787a2fd1840f421",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 64090,
-                "sha": "1daf7913dcf3feb488ba14a858b5a68073e3864c",
+                "size": 66124,
+                "sha": "a6c94bcc73d3725357470e8dca75a1c3be4a7a13",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -68,8 +68,8 @@
               },
               {
                 "path": "index.html",
-                "size": 69712,
-                "sha": "055fcbe9675baf0b58516487e3a58643d0b2b6d0",
+                "size": 72291,
+                "sha": "66f80393a4dae13c4942aa4646aa177af0747be1",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/index.html"
               },
               {
@@ -181,6 +181,58 @@
   ],
   "items": [
     {
+      "id": "commit:chengfengsunce/dashboard:63e01bab7dab",
+      "kind": "commit",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "feat: 需求详情支持一键复制完整需求",
+      "html_url": "https://github.com/chengfengsunce/dashboard/commit/63e01bab7dabcecfe702c73bc787a2fd1840f421",
+      "updated_at": "2026-12-02T02:38:41Z",
+      "actor": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:46",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "400调度工单卡片优化（杨家宁）：系统名称关联终端用户下挂系统、读取报修信息来源",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/46",
+      "updated_at": "2026-12-02T02:22:34Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 46,
+      "created_at": "2026-12-02T02:15:33Z",
+      "body": "- **提出人**：杨家宁\n- **日期**：2026-12-01\n- **渠道**：群[400电话调度中心]\n- **优先级**：P1-本周（现场建单使用中直接遇到的问题）\n\n## 需求点\n1. **系统名称自动关联**：群内报修的消息都带确定的终端用户信息，令旗兵生成工单卡片时，系统名称应直接关联该终端用户下挂的系统，而不是匹配出错误/宽泛的系统名。原话：\"群内报修的系统名称可以直接关联终端用户下挂的系统，这样系统名称会更准确些\"\n2. **读取报修信息来源**：杨家宁建单时在报修文本中备注了\"信息来源于销售工程师田野/销售经理孙胜强\"，但工单卡片没有读取到，上报方式仍默认为400。原话：\"群内报修的上报方式默认是400吗 我在报修的时候备注了信息来源于没有读取到\"\n3. **历史补充案例**（11-30）：岚县正利煤业系统匹配错误案例（已评论至 #5）\n\n## 关联\n- 需求点1、案例3 与 #5（来电识别错误案例排查与匹配规则优化）同主题，评论已同步\n- 需求点2 与 #9（其他来源的任务发群里下单功能）相关，评论已同步\n- 本条为杨家宁反馈的汇总展示，便于看板跟踪",
+      "project_full_name": "400来电调度",
+      "submitter": "杨家宁",
+      "completion_summary": ""
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:47",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "这个一个问题",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/47",
+      "updated_at": "2026-12-02T02:21:27Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 47,
+      "created_at": "2026-12-02T02:21:23Z",
+      "body": "",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "赵金桥",
+      "completion_summary": ""
+    },
+    {
       "id": "issue:chengfengsunce/dashboard:9",
       "kind": "issue",
       "repo": "dashboard",
@@ -219,27 +271,6 @@
       "body": "- **提出人**：周娟娟\n- **日期**：2026-11-18\n- **渠道**：群[400电话调度中心]（群@）\n- **需求明细**：来电系统匹配规则疑问 + 5 个识别错误案例（煤矿识别成非煤、定位识别成排水/环网等）\n- **当前状态**：待排查\n- **优先级**：高（直接影响来电派单准确性）",
       "project_full_name": "400来电调度",
       "submitter": "周娟娟"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:46",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "400调度工单卡片优化（杨家宁）：系统名称关联终端用户下挂系统、读取报修信息来源",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/46",
-      "updated_at": "2026-12-02T02:15:33Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "来电派单/400调度",
-        "P1-本周"
-      ],
-      "number": 46,
-      "created_at": "2026-12-02T02:15:33Z",
-      "body": "- **提出人**：杨家宁\n- **日期**：2026-12-01\n- **渠道**：群[400电话调度中心]\n- **优先级**：P1-本周（现场建单使用中直接遇到的问题）\n\n## 需求点\n1. **系统名称自动关联**：群内报修的消息都带确定的终端用户信息，令旗兵生成工单卡片时，系统名称应直接关联该终端用户下挂的系统，而不是匹配出错误/宽泛的系统名。原话：\"群内报修的系统名称可以直接关联终端用户下挂的系统，这样系统名称会更准确些\"\n2. **读取报修信息来源**：杨家宁建单时在报修文本中备注了\"信息来源于销售工程师田野/销售经理孙胜强\"，但工单卡片没有读取到，上报方式仍默认为400。原话：\"群内报修的上报方式默认是400吗 我在报修的时候备注了信息来源于没有读取到\"\n3. **历史补充案例**（11-30）：岚县正利煤业系统匹配错误案例（已评论至 #5）\n\n## 关联\n- 需求点1、案例3 与 #5（来电识别错误案例排查与匹配规则优化）同主题，评论已同步\n- 需求点2 与 #9（其他来源的任务发群里下单功能）相关，评论已同步\n- 本条为杨家宁反馈的汇总展示，便于看板跟踪",
-      "project_full_name": "400来电调度",
-      "submitter": "杨家宁"
     },
     {
       "id": "issue:chengfengsunce/dashboard:36",
@@ -1141,9 +1172,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 48,
-    "commits": 2,
-    "issues": 46,
+    "items": 50,
+    "commits": 3,
+    "issues": 47,
     "pull_requests": 0,
     "releases": 0
   }
