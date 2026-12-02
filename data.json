@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:28:08Z",
+  "generated_at": "2026-12-02T01:32:24Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-01T11:12:36Z",
+      "updated_at": "2026-12-02T01:28:09Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "a399d1b56b55fda53876b98bfb2b1d9381dccb8d",
+            "sha": "ea80e57a17a3253d58c33044d8249f258f267c2a",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 59607,
-                "sha": "89bb1f9458ddca4edb2f79fdeefab2714a00332e",
+                "size": 60697,
+                "sha": "d9dbda690ae461fcea50a2b021e917c9eba2eb21",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -181,6 +181,48 @@
   ],
   "items": [
     {
+      "id": "issue:chengfengsunce/dashboard:41",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "400调度台大模型测试账号到期切换正式账号：录音解析失败与来电接入中断（12-01事故）",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/41",
+      "updated_at": "2026-12-02T01:32:11Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 41,
+      "created_at": "2026-12-01T07:11:23Z",
+      "body": "- **提出人**：杨家宁（发现）/ 赵金桥（处理）\n- **日期**：2026-12-01\n- **渠道**：群[400电话调度中心]、单聊\n- **优先级建议**：P1-本周（线上事故，已在处理中）\n\n## 背景\n400 调度台之前使用的大模型是一个测试账号，测试账号 11-30 到期（周娟娟 11-30 14:03 提前告知），12-01 切换到正式账号。正式账号有一些配置需要拆开（测试账号反而不需要），切换过程中部分通话转译受到影响。\n\n## 事故时间线（对齐记录）\n1. **12-01 08:44** 杨家宁：400 调度台录音是不是有问题了，有录音没有解析出来 → 原因：大模型测试账号到期\n2. **12-01 10:08** 赵金桥通报：已切换正式账号，部分配置要拆开，可能有些通话转译受到影响，预计中午前陆续恢复稳定\n3. **12-01 13:46** 杨家宁：电话都没有进来（下午来电接入仍未恢复）\n\n## 目标\n1. 排查正式账号切换后来电接入中断问题，恢复 400 来电正常接入与录音解析\n2. 固化测试/正式账号配置差异清单，避免下次账号切换再出配置遗漏\n\n## 验收标准\n- 400 来电正常接入调度台，录音正常解析入库\n- 连续观察至少一个工作日无漏解析、无漏接入\n\n## 边界\n- 大模型账号本身的费用与额度管理不在本 issue 范围",
+      "project_full_name": "400来电调度",
+      "submitter": "杨家宁"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:44",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "DeepScanMini 路径过长导致扫描报错：V2.0.1 已修复，待现场验证闭环",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/44",
+      "updated_at": "2026-12-02T01:31:55Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "P2-排期",
+        "方向质量扫描器"
+      ],
+      "number": 44,
+      "created_at": "2026-12-02T01:31:55Z",
+      "body": "- **提出人**：周永浩\n- **日期**：2026-12-01\n- **渠道**：单聊\n- **缺陷核心**：DeepScanMini 扫描器因生成路径过长导致报错（scan-error.log），与此前报错不同\n- **处理进展**：赵金桥定位为路径过长问题，12-01 09:59 已发 DeepScanMiniV2.0.1.exe；周永浩已将程序放 D 盘根目录、用短目录名（21）直接运行\n- **原始关键原话**：\"不一样的报错，你看看\"；\"路径太长了，等会儿给你一版本\"\n- **当前状态**：已发修复版，待现场验证闭环",
+      "project_full_name": "方向质量扫描器",
+      "submitter": "周永浩"
+    },
+    {
       "id": "issue:chengfengsunce/dashboard:42",
       "kind": "issue",
       "repo": "dashboard",
@@ -200,27 +242,6 @@
       "body": "- **提出人**：王远帅\n- **日期**：2026-11-30（12-01 追加汇报要求）\n- **渠道**：单聊\n- **优先级建议**：P1-本周（有明确周五汇报节点）\n\n## 背景\n王远帅 11-30 要求把 12 月开发计划整理出来，发给领导同步：\n> 一，工具库平台 二，知识库同步检验平台 三，400平台\n\n王远帅追问预计搭建完成时间，赵金桥答复：11 月不停迭代（12 月持续迭代）。\n\n## 需求明细\n1. **工具库平台**：把工具统一收口管理（关联背景：deepscan max 融合版「这周要把工具库拉起来」；DeepScanMini V2.0.1 已发周永浩使用）\n2. **知识库同步检验平台**：与 #36 售后知识库同步治理流程改造衔接（价值筛选→格式治理→准确性审核→入库）\n3. **400平台**：400 调度相关能力平台化（关联 #9 多来源建单、识别解析器优化）\n4. **NAS 文件同步**：已有初步设计思路（王远帅 11-24 曾核对南京同事 NAS 文件同步失败清单，可作为输入场景）\n5. 进展同步：客户画像 2.0（数据采集平台 AI 大模型分析推送指挥大屏）已完成一版（11-30 王远帅确认）\n\n## 明确节点（验收标准）\n- **12-05（周五）前**：输出新平台初步架构与设计思路，与王远帅一起向周经理汇报并征求意见\n- 12 月计划文档发王远帅同步领导\n\n## 边界\n- 各平台详细设计、排期表不在本 issue 内，汇报后再拆 issue",
       "project_full_name": "售后指挥大屏",
       "submitter": "王远帅"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:41",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "400调度台大模型测试账号到期切换正式账号：录音解析失败与来电接入中断（12-01事故）",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/41",
-      "updated_at": "2026-12-02T01:27:53Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "来电派单/400调度",
-        "P1-本周"
-      ],
-      "number": 41,
-      "created_at": "2026-12-01T07:11:23Z",
-      "body": "- **提出人**：杨家宁（发现）/ 赵金桥（处理）\n- **日期**：2026-12-01\n- **渠道**：群[400电话调度中心]、单聊\n- **优先级建议**：P1-本周（线上事故，已在处理中）\n\n## 背景\n400 调度台之前使用的大模型是一个测试账号，测试账号 11-30 到期（周娟娟 11-30 14:03 提前告知），12-01 切换到正式账号。正式账号有一些配置需要拆开（测试账号反而不需要），切换过程中部分通话转译受到影响。\n\n## 事故时间线（对齐记录）\n1. **12-01 08:44** 杨家宁：400 调度台录音是不是有问题了，有录音没有解析出来 → 原因：大模型测试账号到期\n2. **12-01 10:08** 赵金桥通报：已切换正式账号，部分配置要拆开，可能有些通话转译受到影响，预计中午前陆续恢复稳定\n3. **12-01 13:46** 杨家宁：电话都没有进来（下午来电接入仍未恢复）\n\n## 目标\n1. 排查正式账号切换后来电接入中断问题，恢复 400 来电正常接入与录音解析\n2. 固化测试/正式账号配置差异清单，避免下次账号切换再出配置遗漏\n\n## 验收标准\n- 400 来电正常接入调度台，录音正常解析入库\n- 连续观察至少一个工作日无漏解析、无漏接入\n\n## 边界\n- 大模型账号本身的费用与额度管理不在本 issue 范围",
-      "project_full_name": "400来电调度",
-      "submitter": "杨家宁"
     },
     {
       "id": "issue:chengfengsunce/dashboard:9",
@@ -1076,9 +1097,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 45,
+    "items": 46,
     "commits": 2,
-    "issues": 43,
+    "issues": 44,
     "pull_requests": 0,
     "releases": 0
   }
