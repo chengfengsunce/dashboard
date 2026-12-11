@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:43:08Z",
+  "generated_at": "2026-12-11T08:42:26Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-11T03:10:01Z",
+      "updated_at": "2026-12-11T08:42:13Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "30151f96d4e1b7cb7d32a923cfce12fce9e45177",
+            "sha": "c66b6594fd65e610019693bdc1def0024ddfdac1",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -32,8 +32,8 @@
               },
               {
                 "path": "DEPLOY_AUTO_SUBMIT.md",
-                "size": 12433,
-                "sha": "51eb5ce4b45ba59628702291664686c98309e408",
+                "size": 12704,
+                "sha": "ec152fac080653b1ea38c8d98e230acdb50f29ba",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/DEPLOY_AUTO_SUBMIT.md"
               },
               {
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 76590,
-                "sha": "bd99428129f27a2ee490a46f2112230d73d6460c",
+                "sha": "e1f646177bf428b2f1c7122b595e1fdec14d9dcf",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -98,8 +98,8 @@
               },
               {
                 "path": "worker/notifications.mjs",
-                "size": 7257,
-                "sha": "2a8f0c7e1119037e9c9499d62f91102fab106038",
+                "size": 9705,
+                "sha": "b9b86cf2e88812f900938c18fb314e18e74289d4",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/worker/notifications.mjs"
               },
               {
@@ -180,6 +180,97 @@
     }
   ],
   "items": [
+    {
+      "id": "commit:chengfengsunce/dashboard:c66b6594fd65",
+      "kind": "commit",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "feat: 调整完成通知卡片信息结构",
+      "html_url": "https://github.com/chengfengsunce/dashboard/commit/c66b6594fd65e610019693bdc1def0024ddfdac1",
+      "updated_at": "2026-12-11T08:42:03Z",
+      "actor": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:59",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "小北行程结束时应通知对应工程师",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/59",
+      "updated_at": "2026-12-11T08:15:55Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏"
+      ],
+      "number": 59,
+      "created_at": "2026-12-11T08:15:55Z",
+      "body": "**提出人**：赵玉帅\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**需求描述**：\n当工程师的行程结束时，应主动通知对应的工程师本人（或相关区域/调度角色），避免行程状态已结束但工程师或调度方不知情的情况。\n\n**原始对话片段**：\n- [09:37] \"可以\"\n- [09:38] \"怎么结束提示下工程师\"\n\n**当前状态**：小北支持手动结束行程，但结束后不会自动通知任何角色。需补充结束事件的通知逻辑。",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:58",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 400平台手动添加系统名称后部分建单未生效",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/58",
+      "updated_at": "2026-12-11T08:15:52Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏"
+      ],
+      "number": 58,
+      "created_at": "2026-12-11T08:15:52Z",
+      "body": "**提出人**：杨家宁\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**问题描述**：\n杨家宁在400平台手动操作添加系统名称后，观察到有的建单记录状态有变化，有的没有变化。推测手动操作数据后，与平台已存在的某条建单记录存在状态同步问题。\n\n**原始对话片段**：\n- [14:45] \"我在平台添加了系统名称\"\n- [14:45] \"有一条有变化\"\n- [14:45] \"一条没有变化\"\n\n**关联**：与「系统名称模糊匹配失败」问题相关，可能是同一根因在不同操作路径下的表现。",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:57",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 400私聊建单生成卡片数与平台显示数不一致",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/57",
+      "updated_at": "2026-12-11T08:15:49Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏"
+      ],
+      "number": 57,
+      "created_at": "2026-12-11T08:15:49Z",
+      "body": "**提出人**：杨家宁\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**问题描述**：\n私聊建单场景下，小北回复生成了卡片，但平台上显示的数量与实际生成数量不一致。杨家宁反馈\"生成俩卡片 平台上显示一个\"。\n\n**原始对话片段**：\n- [14:31] \"生成俩卡片  平台上显示一个\"\n- [14:32] \"识别的是对的 客户拿别人手机打的电话估计\"\n\n**排查中**：杨家宁后续提到\"我在平台添加了系统名称，有一条有变化，一条没有变化\"，可能与手动操作平台数据后状态同步有关。",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:56",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 400调度建单系统名称识别不支持模糊匹配：矿名简称/全称/别名无法匹配到终端用户下挂系统",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/56",
+      "updated_at": "2026-12-11T08:15:46Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏"
+      ],
+      "number": 56,
+      "created_at": "2026-12-11T08:15:46Z",
+      "body": "**提出人**：杨家宁\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**问题描述**：\n建单时输入系统名称，系统不进行模糊匹配，导致矿名简称、全称或别名无法正确匹配到终端用户下挂的系统。杨家宁实测：发\"探放水\"系统无法识别，但该矿确实有此系统；发\"天誉\"时因有两个同名矿导致选不出终端用户；只有输入精确全称时才能识别成功。\n\n**原始对话片段**：\n- [11:13] \"这个报错啥意思啊\"\n- [11:14] \"误判了吧 没有发过这个啊\"\n- [11:16] \"已经给他发是探放水了，他识别的时候不进行模糊匹配吗 这个矿确实是有这个系统的\"\n\n**相关上下文**：已有 #46 大需求「系统名称关联终端用户下挂系统」，本 issue 是该需求实现中的匹配规则缺陷。",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
     {
       "id": "issue:chengfengsunce/dashboard:52",
       "kind": "issue",
@@ -1318,9 +1409,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 56,
-    "commits": 1,
-    "issues": 55,
+    "items": 61,
+    "commits": 2,
+    "issues": 59,
     "pull_requests": 0,
     "releases": 0
   }
