@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:23:57Z",
+  "generated_at": "2026-12-11T02:29:12Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-09T22:06:48Z",
+      "updated_at": "2026-12-10T10:23:59Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "2f15e57611d82f565dd91ecbe75e02bdfea46e7c",
+            "sha": "d73e2f9f94b9e9c123a2533d9b5e2e72522427b8",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 66815,
-                "sha": "d1f8716247d695b590e4c28473ec0969f6ae801d",
+                "sha": "051da25d6bad7f575562695aa3be4ec59adc82a4",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -181,15 +181,213 @@
   ],
   "items": [
     {
-      "id": "commit:chengfengsunce/dashboard:63e01bab7dab",
-      "kind": "commit",
+      "id": "issue:chengfengsunce/dashboard:50",
+      "kind": "issue",
       "repo": "dashboard",
       "repo_full_name": "chengfengsunce/dashboard",
       "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "feat: 需求详情支持一键复制完整需求",
-      "html_url": "https://github.com/chengfengsunce/dashboard/commit/63e01bab7dabcecfe702c73bc787a2fd1840f421",
-      "updated_at": "2026-12-02T02:38:41Z",
-      "actor": "chengfengsunce"
+      "title": "[缺陷] 安卓端400接报页面适配问题：系统字段无法输入关键词弹出下拉、弹层遮挡无法填写、显示不全（已修复待确认）",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/50",
+      "updated_at": "2026-12-11T02:28:56Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 50,
+      "created_at": "2026-12-11T02:28:11Z",
+      "body": "会话: 400电话调度中心\n\n**提出**：2026-12-08 ~ 12-09，刘亚红（400电话调度中心群 + 单聊）\n\n**现象**：\n1. 安卓手机上系统的位置没办法输入关键词（如输入「定位」）弹出下拉选项（苹果手机可以，安卓不行）；\n2. 点下面的系统、影响等区域，页面被遮住，填不了；\n3. 显示一直跳，一会有一行、一会一个字，显示不全。\n\n**原始关键原话**：「系统的位置没办法输入关键词，比如：定位，弹出下拉选项」「页面都遮住了，填不了」\n\n**进展**：2026-12-10 刘亚红确认「下拉系统我看有了」「问题和影响可以了，可以上下滑动」，已修复，待现场继续验证后闭环。",
+      "project_full_name": "来电派单/400调度",
+      "submitter": "刘亚红"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:34",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "行程信息减负：工程师只上报到矿/离矿，指挥大屏自动从CBMP拉取匹配填充任务信息",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/34",
+      "updated_at": "2026-12-11T02:28:54Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P1-本周"
+      ],
+      "number": 34,
+      "created_at": "2026-11-26T00:54:53Z",
+      "body": "- **提出人**：王远帅（转达领导想法）\n- **日期**：2026-11-25 09:49-09:56\n- **渠道**：单聊\n- **背景**：指挥大屏↔CBMP已打通。行程信息目前依赖钉钉侧工程师手工填报：终端用户名称、系统名称、任务类型、到矿/离矿时间等；手工填报项多、容易不准，任务类型人工自选容易不全。\n- **需求明细（两条路径）**：\n  1. 工程师只需上报**【到矿、离矿】两个关键节点**；同时间段 CBMP 里本身就有对应的任务数据，由指挥大屏**自动拉取、匹配填充**任务信息（任务编号、任务类型、系统等），减少一线填报工作量；\n  2. 个人 agent 平台做 SKILL，把行程汇报变简单规范。\n- **状态**：王远帅问“你看能实现不”，需评估可行性并回复。\n- **原始关键原话**：“只发一个到矿、离矿、自动向CBMP中获取信息与识别”“不是为了让工程师填写正确，是让工程师操作方便”",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "王远帅"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:33",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "售后大屏服务类型/维护类型入库优化：关键字自动校正入库 + 明确“格式错误拒绝入库”提示",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/33",
+      "updated_at": "2026-12-11T02:28:52Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P1-本周"
+      ],
+      "number": 33,
+      "created_at": "2026-11-26T00:54:51Z",
+      "body": "- **提出人**：王远帅\n- **日期**：2026-11-25 09:36-09:46\n- **渠道**：单聊\n- **需求核心**：输入不标准导致售后大屏服务类型不显示，要求改为“关键字自动校正 + 明确拒绝入库提示”\n- **需求明细**：\n  1. **关键字自动识别，自动校正入库**：如未写维护类型、写成“售后类型/售后任务”等非标准写法时自动识别校正；\n  2. 无法准确识别时，提示工程师要明确说明拒绝入库，提示文案：**“格式错误，拒绝入库，请按照提示修改后提交”**（当前提示没有明确说明是否拒绝入库）。\n- **决策背景**：非核心字段现为弱校验（此前强校验全部拒绝，一线反馈压力大）；王远帅明确“都有提示了还不会纠正就是工程师的问题，让他们找大区经理”，并指示“按照我的意思修改就行，今天让赵玉帅进行宣贯”。\n- **关联**：与 #12（维护类型误报成售后类型）同属工程师填报规范问题，可一并处理。\n- **原始关键原话**：“关键字自动识别，自动校正入库”“格式错误，拒绝入库，请按照提示修改后提交”",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "王远帅"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:10",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "销售部客户信息同步到指挥大屏：新增9个字段及匹配逻辑",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/10",
+      "updated_at": "2026-12-11T02:28:50Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏"
+      ],
+      "number": 10,
+      "created_at": "2026-11-20T01:23:10Z",
+      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-16\n- **渠道**：单聊\n- **需求明细**：销售部客户信息同步到指挥大屏，已给出完整规则——新增上级单位、大区、大区经理、区域、区域经理、销售工程师、属性、矿井类型、直属执法部门 9 个字段及匹配逻辑\n- **当前状态**：进行中\n- **优先级**：核心大需求，工作量最大",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "周娟娟"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:37",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "小北行程反馈增强：提醒待分配隐患任务 + 临近未覆盖终端用户@大区售后经理",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/37",
+      "updated_at": "2026-12-11T02:28:48Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P1-本周"
+      ],
+      "number": 37,
+      "created_at": "2026-11-30T01:47:22Z",
+      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-27\n- **渠道**：单聊\n- **优先级建议**：P1-本周\n\n## 需求\n工程师 @小北 发行程后，小北的反馈中增加两项提醒：\n\n1. 同一终端用户下，**隐患任务分配中「待分配」的隐患任务**提醒\n2. 距离此终端用户**较近的、未被覆盖的终端用户**清单，并 @大区售后经理 提醒进行任务安排\n\n## 原话\n> 工程师@小北发行程后，小北可以反馈出来同一终端用户中：1.隐患任务分配中待分配的隐患任务，2。距离此终端用户中距离近的未覆盖的终端用户来@大区售后经理来提醒进行任务安排。",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "周娟娟"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:53",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 人卡分离检测工具v2.5卡号漏匹配：几十个卡号在neate日志中匹配不到轨迹",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/53",
+      "updated_at": "2026-12-11T02:28:18Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "硬件收敛/数据验证",
+        "P2-排期"
+      ],
+      "number": 53,
+      "created_at": "2026-12-11T02:28:18Z",
+      "body": "会话: 单聊（王海州）\n\n**提出**：2026-12-08 10:26，王海州（郭屯矿疑似人卡分离数据）\n\n**现象**：人卡分离检测工具 2.5 版判断逻辑疑似有问题——根据 Excel 表格里的工号去匹配人员信息表中的卡号，再通过卡号去 neate 日志找轨迹，系统前台、后台都有信息，但几十个卡号在日志里没找到轨迹。\n\n**原始关键原话**：「有几十个卡号没找到你得看一下咋回事了」\n\n**讨论进展**：金桥反馈可能是中间有心跳包但没有轨迹导致匹配不到，需进一步核实判定逻辑。",
+      "project_full_name": "硬件收敛/数据验证",
+      "submitter": "王海州"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:52",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "小北行程指令提示词辅助：工程师输入关键字@小北时，小北返回对应格式的提示词模板",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/52",
+      "updated_at": "2026-12-11T02:28:16Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P2-排期"
+      ],
+      "number": 52,
+      "created_at": "2026-12-11T02:28:16Z",
+      "body": "会话: 单聊（赵玉帅）\n\n**提出**：2026-12-10 14:55，赵玉帅\n\n**需求核心**：工程师对小北行程上报格式玩不转，希望做成：工程师写上关键字@小北，小北返回对应场景的提示词模板（像单独发给小北时给出的格式提示一样），降低行程上报出错率。\n\n**背景案例**：李垚波发巡检行程时因行程冲突被小北拒绝保存，工程师不知道如何改写。\n\n**原始关键原话**：「能做成工程师写上关键字@小北，小北给提示词」",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "赵玉帅"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:51",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "服务覆盖统计规则优化：终端用户包含系统均非北路服务的，不计入服务覆盖统计，并在服务热力图支持筛选",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/51",
+      "updated_at": "2026-12-11T02:28:13Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P2-排期"
+      ],
+      "number": 51,
+      "created_at": "2026-12-11T02:28:13Z",
+      "body": "会话: 单聊（周娟娟）\n\n**提出**：2026-12-10 15:17，周娟娟\n\n**需求核心**：服务覆盖统计口径优化——如果终端用户包含的系统都非我公司服务的，那么可以不统计在服务覆盖里面；加上该口径后，在服务热力图那边也可以进行筛选。\n\n**原始关键原话**：「如果终端用户包含的系统都非我公司服务的，那么可以不统计在服务覆盖里面」",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "周娟娟"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:49",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 400工单卡片查明页分页异常：3个问题被分成5页（第二、三个问题各生成2页）",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/49",
+      "updated_at": "2026-12-11T02:28:09Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 49,
+      "created_at": "2026-12-11T02:28:09Z",
+      "body": "会话: 400电话调度中心\n\n**提出**：2026-12-11 09:33，杨家宁\n\n**现象**：工单实际是 3 个问题，查明页页签/分页却是 5 个——第二、三个问题各被分成了 2 页（1/5 分页），页签数量与问题数量不一致。\n\n**原始关键原话**：「实际是3个问题 第二、三个问题生成了2页」\n\n**进展**：已定位分页依据为渲染后可视高度溢出（detailBlocks 按问题拆块后 fitDetailPages 二分切页），修复中，待验证。",
+      "project_full_name": "来电派单/400调度",
+      "submitter": "杨家宁"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:48",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "400调度工单跨天规则修改：昨日工单次日自动变已处理，需改为人工处理后才变状态",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/48",
+      "updated_at": "2026-12-11T02:28:07Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 48,
+      "created_at": "2026-12-11T02:28:07Z",
+      "body": "会话: 400电话调度中心\n\n**提出**：2026-12-10 10:28，杨家宁\n\n**需求核心**：现在 400电话调度中心昨天的单子默认就变成已处理了，这个规则需要修改下，只有人工处理后才能变处理状态。\n\n**原始关键原话**：「昨天的单子默认就变成已处理了，这个规则需要修改下，只有人工处理后才能变处理状态」",
+      "project_full_name": "来电派单/400调度",
+      "submitter": "杨家宁"
     },
     {
       "id": "issue:chengfengsunce/dashboard:46",
@@ -401,47 +599,6 @@
       "submitter": "周娟娟"
     },
     {
-      "id": "issue:chengfengsunce/dashboard:10",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "销售部客户信息同步到指挥大屏：新增9个字段及匹配逻辑",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/10",
-      "updated_at": "2026-12-01T07:11:14Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "售后指挥大屏"
-      ],
-      "number": 10,
-      "created_at": "2026-11-20T01:23:10Z",
-      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-16\n- **渠道**：单聊\n- **需求明细**：销售部客户信息同步到指挥大屏，已给出完整规则——新增上级单位、大区、大区经理、区域、区域经理、销售工程师、属性、矿井类型、直属执法部门 9 个字段及匹配逻辑\n- **当前状态**：进行中\n- **优先级**：核心大需求，工作量最大",
-      "project_full_name": "售后指挥大屏",
-      "submitter": "周娟娟"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:34",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "行程信息减负：工程师只上报到矿/离矿，指挥大屏自动从CBMP拉取匹配填充任务信息",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/34",
-      "updated_at": "2026-12-01T07:11:11Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "售后指挥大屏",
-        "P1-本周"
-      ],
-      "number": 34,
-      "created_at": "2026-11-26T00:54:53Z",
-      "body": "- **提出人**：王远帅（转达领导想法）\n- **日期**：2026-11-25 09:49-09:56\n- **渠道**：单聊\n- **背景**：指挥大屏↔CBMP已打通。行程信息目前依赖钉钉侧工程师手工填报：终端用户名称、系统名称、任务类型、到矿/离矿时间等；手工填报项多、容易不准，任务类型人工自选容易不全。\n- **需求明细（两条路径）**：\n  1. 工程师只需上报**【到矿、离矿】两个关键节点**；同时间段 CBMP 里本身就有对应的任务数据，由指挥大屏**自动拉取、匹配填充**任务信息（任务编号、任务类型、系统等），减少一线填报工作量；\n  2. 个人 agent 平台做 SKILL，把行程汇报变简单规范。\n- **状态**：王远帅问“你看能实现不”，需评估可行性并回复。\n- **原始关键原话**：“只发一个到矿、离矿、自动向CBMP中获取信息与识别”“不是为了让工程师填写正确，是让工程师操作方便”",
-      "project_full_name": "售后指挥大屏",
-      "submitter": "王远帅"
-    },
-    {
       "id": "issue:chengfengsunce/dashboard:38",
       "kind": "issue",
       "repo": "dashboard",
@@ -507,27 +664,6 @@
       "submitter": "王远帅"
     },
     {
-      "id": "issue:chengfengsunce/dashboard:37",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "小北行程反馈增强：提醒待分配隐患任务 + 临近未覆盖终端用户@大区售后经理",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/37",
-      "updated_at": "2026-11-30T01:47:22Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "售后指挥大屏",
-        "P1-本周"
-      ],
-      "number": 37,
-      "created_at": "2026-11-30T01:47:22Z",
-      "body": "- **提出人**：周娟娟\n- **日期**：2026-11-27\n- **渠道**：单聊\n- **优先级建议**：P1-本周\n\n## 需求\n工程师 @小北 发行程后，小北的反馈中增加两项提醒：\n\n1. 同一终端用户下，**隐患任务分配中「待分配」的隐患任务**提醒\n2. 距离此终端用户**较近的、未被覆盖的终端用户**清单，并 @大区售后经理 提醒进行任务安排\n\n## 原话\n> 工程师@小北发行程后，小北可以反馈出来同一终端用户中：1.隐患任务分配中待分配的隐患任务，2。距离此终端用户中距离近的未覆盖的终端用户来@大区售后经理来提醒进行任务安排。",
-      "project_full_name": "售后指挥大屏",
-      "submitter": "周娟娟"
-    },
-    {
       "id": "issue:chengfengsunce/dashboard:32",
       "kind": "issue",
       "repo": "dashboard",
@@ -588,27 +724,6 @@
       "body": "- **提出人**：周永浩\n- **日期**：2026-11-10~13\n- **渠道**：群[硬件收敛版本数据验证]（连续催促）\n- **需求明细**：①分天合并结果不一致，要求出一版直接能扫三天的工具；②15s 取值算法疑似有问题待排查；③展示指标判断逻辑（11-11 已发 3 份说明文档，部分交付；11-13 对方验证报告称“总体变化不大”）\n- **当前状态**：进行中，对方持续催促",
       "project_full_name": "硬件收敛数据验证",
       "submitter": "周永浩"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:33",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "售后大屏服务类型/维护类型入库优化：关键字自动校正入库 + 明确“格式错误拒绝入库”提示",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/33",
-      "updated_at": "2026-11-30T01:46:56Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "售后指挥大屏",
-        "P1-本周"
-      ],
-      "number": 33,
-      "created_at": "2026-11-26T00:54:51Z",
-      "body": "- **提出人**：王远帅\n- **日期**：2026-11-25 09:36-09:46\n- **渠道**：单聊\n- **需求核心**：输入不标准导致售后大屏服务类型不显示，要求改为“关键字自动校正 + 明确拒绝入库提示”\n- **需求明细**：\n  1. **关键字自动识别，自动校正入库**：如未写维护类型、写成“售后类型/售后任务”等非标准写法时自动识别校正；\n  2. 无法准确识别时，提示工程师要明确说明拒绝入库，提示文案：**“格式错误，拒绝入库，请按照提示修改后提交”**（当前提示没有明确说明是否拒绝入库）。\n- **决策背景**：非核心字段现为弱校验（此前强校验全部拒绝，一线反馈压力大）；王远帅明确“都有提示了还不会纠正就是工程师的问题，让他们找大区经理”，并指示“按照我的意思修改就行，今天让赵玉帅进行宣贯”。\n- **关联**：与 #12（维护类型误报成售后类型）同属工程师填报规范问题，可一并处理。\n- **原始关键原话**：“关键字自动识别，自动校正入库”“格式错误，拒绝入库，请按照提示修改后提交”",
-      "project_full_name": "售后指挥大屏",
-      "submitter": "王远帅"
     },
     {
       "id": "issue:chengfengsunce/dashboard:7",
@@ -1161,9 +1276,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 49,
-    "commits": 2,
-    "issues": 47,
+    "items": 54,
+    "commits": 1,
+    "issues": 53,
     "pull_requests": 0,
     "releases": 0
   }
