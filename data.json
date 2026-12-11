@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:29:31Z",
+  "generated_at": "2026-12-11T03:10:00Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-11T02:29:13Z",
+      "updated_at": "2026-12-11T02:29:32Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "8279ae79838867f0a5079c0b78d97a9eca8c2b0c",
+            "sha": "37c8d426eb98a2e5e9d6f1b1f4a4c37401261bb3",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 74329,
-                "sha": "e9567a5621435abd00d8f9f4483e327277e4f13a",
+                "sha": "247080bf219f96b9bef7f8e97a6faaf5a8151f12",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -181,6 +181,69 @@
   ],
   "items": [
     {
+      "id": "issue:chengfengsunce/dashboard:52",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "小北行程指令提示词辅助：工程师输入关键字@小北时，小北返回对应格式的提示词模板",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/52",
+      "updated_at": "2026-12-11T03:09:47Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P2-排期"
+      ],
+      "number": 52,
+      "created_at": "2026-12-11T02:28:16Z",
+      "body": "会话: 单聊（赵玉帅）\n\n**提出**：2026-12-10 14:55，赵玉帅\n\n**需求核心**：工程师对小北行程上报格式玩不转，希望做成：工程师写上关键字@小北，小北返回对应场景的提示词模板（像单独发给小北时给出的格式提示一样），降低行程上报出错率。\n\n**背景案例**：李垚波发巡检行程时因行程冲突被小北拒绝保存，工程师不知道如何改写。\n\n**原始关键原话**：「能做成工程师写上关键字@小北，小北给提示词」",
+      "project_full_name": "售后指挥大屏",
+      "submitter": "赵玉帅"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:55",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 400来电卡片群内弹出延迟：来电结束后卡片弹出特别慢",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/55",
+      "updated_at": "2026-12-11T03:09:45Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 55,
+      "created_at": "2026-12-11T03:09:45Z",
+      "body": "会话: 单聊（杨家宁）\n\n**提出**：2026-12-11 10:14，杨家宁（附400电话调度中心群截图，卡片 400来电 12/11 08:26｜44秒）\n\n**现象**：早上有一条400来电卡片在群内弹出特别慢，影响调度及时查看。\n\n**原始关键原话**：「早上有一条弹出特别慢」",
+      "project_full_name": "来电派单/400调度",
+      "submitter": "杨家宁"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:54",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 400平台来电记录显示缺失：同一主叫号码两条来电，平台只显示一条",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/54",
+      "updated_at": "2026-12-11T03:09:43Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 54,
+      "created_at": "2026-12-11T03:09:43Z",
+      "body": "会话: 单聊（杨家宁）\n\n**提出**：2026-12-11 10:13，杨家宁（附未接记录列表截图）\n\n**现象**：两条一样的主叫号码来电（截图示例 1054758823，内蒙归属地，被叫 15503502554，12-11 早），其中一条在平台显示、另一条不显示，未接记录列表查询不完整。\n\n**原始关键原话**：「两条一样的电话有一条在平台显示 一条不显示」",
+      "project_full_name": "来电派单/400调度",
+      "submitter": "杨家宁"
+    },
+    {
       "id": "issue:chengfengsunce/dashboard:50",
       "kind": "issue",
       "repo": "dashboard",
@@ -304,27 +367,6 @@
       "body": "会话: 单聊（王海州）\n\n**提出**：2026-12-08 10:26，王海州（郭屯矿疑似人卡分离数据）\n\n**现象**：人卡分离检测工具 2.5 版判断逻辑疑似有问题——根据 Excel 表格里的工号去匹配人员信息表中的卡号，再通过卡号去 neate 日志找轨迹，系统前台、后台都有信息，但几十个卡号在日志里没找到轨迹。\n\n**原始关键原话**：「有几十个卡号没找到你得看一下咋回事了」\n\n**讨论进展**：金桥反馈可能是中间有心跳包但没有轨迹导致匹配不到，需进一步核实判定逻辑。",
       "project_full_name": "硬件收敛/数据验证",
       "submitter": "王海州"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:52",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "小北行程指令提示词辅助：工程师输入关键字@小北时，小北返回对应格式的提示词模板",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/52",
-      "updated_at": "2026-12-11T02:28:16Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "售后指挥大屏",
-        "P2-排期"
-      ],
-      "number": 52,
-      "created_at": "2026-12-11T02:28:16Z",
-      "body": "会话: 单聊（赵玉帅）\n\n**提出**：2026-12-10 14:55，赵玉帅\n\n**需求核心**：工程师对小北行程上报格式玩不转，希望做成：工程师写上关键字@小北，小北返回对应场景的提示词模板（像单独发给小北时给出的格式提示一样），降低行程上报出错率。\n\n**背景案例**：李垚波发巡检行程时因行程冲突被小北拒绝保存，工程师不知道如何改写。\n\n**原始关键原话**：「能做成工程师写上关键字@小北，小北给提示词」",
-      "project_full_name": "售后指挥大屏",
-      "submitter": "赵玉帅"
     },
     {
       "id": "issue:chengfengsunce/dashboard:51",
@@ -1276,9 +1318,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 54,
+    "items": 56,
     "commits": 1,
-    "issues": 53,
+    "issues": 55,
     "pull_requests": 0,
     "releases": 0
   }
