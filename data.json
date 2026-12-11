@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:42:26Z",
+  "generated_at": "2026-12-11T20:10:12Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-11T08:42:13Z",
+      "updated_at": "2026-12-11T08:42:26Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "c66b6594fd65e610019693bdc1def0024ddfdac1",
+            "sha": "630e0d517f5909b344e3db8e5e9a421b5b22530a",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 76590,
-                "sha": "e1f646177bf428b2f1c7122b595e1fdec14d9dcf",
+                "size": 82596,
+                "sha": "35fcce5211c286a5a902320a4dc8d63e3fb693ab",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -181,75 +181,28 @@
   ],
   "items": [
     {
-      "id": "commit:chengfengsunce/dashboard:c66b6594fd65",
-      "kind": "commit",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "feat: 调整完成通知卡片信息结构",
-      "html_url": "https://github.com/chengfengsunce/dashboard/commit/c66b6594fd65e610019693bdc1def0024ddfdac1",
-      "updated_at": "2026-12-11T08:42:03Z",
-      "actor": "chengfengsunce"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:59",
+      "id": "issue:chengfengsunce/dashboard:53",
       "kind": "issue",
       "repo": "dashboard",
       "repo_full_name": "chengfengsunce/dashboard",
       "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "小北行程结束时应通知对应工程师",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/59",
-      "updated_at": "2026-12-11T08:15:55Z",
-      "state": "open",
+      "title": "[缺陷] 人卡分离检测工具v2.5卡号漏匹配：几十个卡号在neate日志中匹配不到轨迹",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/53",
+      "updated_at": "2026-12-11T08:54:23Z",
+      "state": "closed",
       "actor": "chengfengsunce",
       "labels": [
-        "售后指挥大屏"
+        "硬件收敛/数据验证",
+        "P2-排期"
       ],
-      "number": 59,
-      "created_at": "2026-12-11T08:15:55Z",
-      "body": "**提出人**：赵玉帅\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**需求描述**：\n当工程师的行程结束时，应主动通知对应的工程师本人（或相关区域/调度角色），避免行程状态已结束但工程师或调度方不知情的情况。\n\n**原始对话片段**：\n- [09:37] \"可以\"\n- [09:38] \"怎么结束提示下工程师\"\n\n**当前状态**：小北支持手动结束行程，但结束后不会自动通知任何角色。需补充结束事件的通知逻辑。",
-      "project_full_name": "chengfengsunce/dashboard",
-      "submitter": "chengfengsunce"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:58",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "[缺陷] 400平台手动添加系统名称后部分建单未生效",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/58",
-      "updated_at": "2026-12-11T08:15:52Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "售后指挥大屏"
-      ],
-      "number": 58,
-      "created_at": "2026-12-11T08:15:52Z",
-      "body": "**提出人**：杨家宁\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**问题描述**：\n杨家宁在400平台手动操作添加系统名称后，观察到有的建单记录状态有变化，有的没有变化。推测手动操作数据后，与平台已存在的某条建单记录存在状态同步问题。\n\n**原始对话片段**：\n- [14:45] \"我在平台添加了系统名称\"\n- [14:45] \"有一条有变化\"\n- [14:45] \"一条没有变化\"\n\n**关联**：与「系统名称模糊匹配失败」问题相关，可能是同一根因在不同操作路径下的表现。",
-      "project_full_name": "chengfengsunce/dashboard",
-      "submitter": "chengfengsunce"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:57",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "[缺陷] 400私聊建单生成卡片数与平台显示数不一致",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/57",
-      "updated_at": "2026-12-11T08:15:49Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "售后指挥大屏"
-      ],
-      "number": 57,
-      "created_at": "2026-12-11T08:15:49Z",
-      "body": "**提出人**：杨家宁\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**问题描述**：\n私聊建单场景下，小北回复生成了卡片，但平台上显示的数量与实际生成数量不一致。杨家宁反馈\"生成俩卡片 平台上显示一个\"。\n\n**原始对话片段**：\n- [14:31] \"生成俩卡片  平台上显示一个\"\n- [14:32] \"识别的是对的 客户拿别人手机打的电话估计\"\n\n**排查中**：杨家宁后续提到\"我在平台添加了系统名称，有一条有变化，一条没有变化\"，可能与手动操作平台数据后状态同步有关。",
-      "project_full_name": "chengfengsunce/dashboard",
-      "submitter": "chengfengsunce"
+      "number": 53,
+      "created_at": "2026-12-11T02:28:18Z",
+      "body": "会话: 单聊（王海州）\n\n**提出**：2026-12-08 10:26，王海州（郭屯矿疑似人卡分离数据）\n\n**现象**：人卡分离检测工具 2.5 版判断逻辑疑似有问题——根据 Excel 表格里的工号去匹配人员信息表中的卡号，再通过卡号去 neate 日志找轨迹，系统前台、后台都有信息，但几十个卡号在日志里没找到轨迹。\n\n**原始关键原话**：「有几十个卡号没找到你得看一下咋回事了」\n\n**讨论进展**：金桥反馈可能是中间有心跳包但没有轨迹导致匹配不到，需进一步核实判定逻辑。",
+      "project_full_name": "硬件收敛/数据验证",
+      "submitter": "王海州",
+      "completion_summary": "",
+      "completion_draft": "",
+      "completion_draft_updated_at": "2026-12-11T08:54:22.678Z"
     },
     {
       "id": "issue:chengfengsunce/dashboard:56",
@@ -259,8 +212,8 @@
       "repo_url": "https://github.com/chengfengsunce/dashboard",
       "title": "[缺陷] 400调度建单系统名称识别不支持模糊匹配：矿名简称/全称/别名无法匹配到终端用户下挂系统",
       "html_url": "https://github.com/chengfengsunce/dashboard/issues/56",
-      "updated_at": "2026-12-11T08:15:46Z",
-      "state": "open",
+      "updated_at": "2026-12-11T08:53:31Z",
+      "state": "closed",
       "actor": "chengfengsunce",
       "labels": [
         "售后指挥大屏"
@@ -269,7 +222,105 @@
       "created_at": "2026-12-11T08:15:46Z",
       "body": "**提出人**：杨家宁\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**问题描述**：\n建单时输入系统名称，系统不进行模糊匹配，导致矿名简称、全称或别名无法正确匹配到终端用户下挂的系统。杨家宁实测：发\"探放水\"系统无法识别，但该矿确实有此系统；发\"天誉\"时因有两个同名矿导致选不出终端用户；只有输入精确全称时才能识别成功。\n\n**原始对话片段**：\n- [11:13] \"这个报错啥意思啊\"\n- [11:14] \"误判了吧 没有发过这个啊\"\n- [11:16] \"已经给他发是探放水了，他识别的时候不进行模糊匹配吗 这个矿确实是有这个系统的\"\n\n**相关上下文**：已有 #46 大需求「系统名称关联终端用户下挂系统」，本 issue 是该需求实现中的匹配规则缺陷。",
       "project_full_name": "chengfengsunce/dashboard",
-      "submitter": "chengfengsunce"
+      "submitter": "刘亚红",
+      "completion_summary": "安卓手机端的ui匹配问题及系统模糊匹配",
+      "completion_draft": "安卓手机端的ui匹配问题及系统模糊匹配",
+      "completion_draft_updated_at": "2026-12-11T08:53:31.014Z"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:57",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 400私聊建单生成卡片数与平台显示数不一致",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/57",
+      "updated_at": "2026-12-11T08:47:32Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏"
+      ],
+      "number": 57,
+      "created_at": "2026-12-11T08:15:49Z",
+      "body": "**提出人**：杨家宁\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**问题描述**：\n私聊建单场景下，小北回复生成了卡片，但平台上显示的数量与实际生成数量不一致。杨家宁反馈\"生成俩卡片 平台上显示一个\"。\n\n**原始对话片段**：\n- [14:31] \"生成俩卡片  平台上显示一个\"\n- [14:32] \"识别的是对的 客户拿别人手机打的电话估计\"\n\n**排查中**：杨家宁后续提到\"我在平台添加了系统名称，有一条有变化，一条没有变化\"，可能与手动操作平台数据后状态同步有关。",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "赵金桥",
+      "completion_summary": ""
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:54",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 400平台来电记录显示缺失：同一主叫号码两条来电，平台只显示一条",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/54",
+      "updated_at": "2026-12-11T08:47:31Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [
+        "来电派单/400调度",
+        "P1-本周"
+      ],
+      "number": 54,
+      "created_at": "2026-12-11T03:09:43Z",
+      "body": "会话: 单聊（杨家宁）\n\n**提出**：2026-12-11 10:13，杨家宁（附未接记录列表截图）\n\n**现象**：两条一样的主叫号码来电（截图示例 1054758823，内蒙归属地，被叫 15503502554，12-11 早），其中一条在平台显示、另一条不显示，未接记录列表查询不完整。\n\n**原始关键原话**：「两条一样的电话有一条在平台显示 一条不显示」",
+      "project_full_name": "来电派单/400调度",
+      "submitter": "杨家宁",
+      "completion_summary": ""
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:58",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 400平台手动添加系统名称后部分建单未生效",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/58",
+      "updated_at": "2026-12-11T08:45:43Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏"
+      ],
+      "number": 58,
+      "created_at": "2026-12-11T08:15:52Z",
+      "body": "**提出人**：杨家宁\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**问题描述**：\n杨家宁在400平台手动操作添加系统名称后，观察到有的建单记录状态有变化，有的没有变化。推测手动操作数据后，与平台已存在的某条建单记录存在状态同步问题。\n\n**原始对话片段**：\n- [14:45] \"我在平台添加了系统名称\"\n- [14:45] \"有一条有变化\"\n- [14:45] \"一条没有变化\"\n\n**关联**：与「系统名称模糊匹配失败」问题相关，可能是同一根因在不同操作路径下的表现。",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "赵金桥",
+      "completion_summary": ""
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:59",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "小北行程结束时应通知对应工程师",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/59",
+      "updated_at": "2026-12-11T08:45:24Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏"
+      ],
+      "number": 59,
+      "created_at": "2026-12-11T08:15:55Z",
+      "body": "**提出人**：赵玉帅\n**日期**：2026-12-11\n**渠道**：与赵金桥单聊\n\n**需求描述**：\n当工程师的行程结束时，应主动通知对应的工程师本人（或相关区域/调度角色），避免行程状态已结束但工程师或调度方不知情的情况。\n\n**原始对话片段**：\n- [09:37] \"可以\"\n- [09:38] \"怎么结束提示下工程师\"\n\n**当前状态**：小北支持手动结束行程，但结束后不会自动通知任何角色。需补充结束事件的通知逻辑。",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "赵金桥"
+    },
+    {
+      "id": "commit:chengfengsunce/dashboard:c66b6594fd65",
+      "kind": "commit",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "feat: 调整完成通知卡片信息结构",
+      "html_url": "https://github.com/chengfengsunce/dashboard/commit/c66b6594fd65e610019693bdc1def0024ddfdac1",
+      "updated_at": "2026-12-11T08:42:03Z",
+      "actor": "chengfengsunce"
     },
     {
       "id": "issue:chengfengsunce/dashboard:52",
@@ -310,27 +361,6 @@
       "number": 55,
       "created_at": "2026-12-11T03:09:45Z",
       "body": "会话: 单聊（杨家宁）\n\n**提出**：2026-12-11 10:14，杨家宁（附400电话调度中心群截图，卡片 400来电 12/11 08:26｜44秒）\n\n**现象**：早上有一条400来电卡片在群内弹出特别慢，影响调度及时查看。\n\n**原始关键原话**：「早上有一条弹出特别慢」",
-      "project_full_name": "来电派单/400调度",
-      "submitter": "杨家宁"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:54",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "[缺陷] 400平台来电记录显示缺失：同一主叫号码两条来电，平台只显示一条",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/54",
-      "updated_at": "2026-12-11T03:09:43Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "来电派单/400调度",
-        "P1-本周"
-      ],
-      "number": 54,
-      "created_at": "2026-12-11T03:09:43Z",
-      "body": "会话: 单聊（杨家宁）\n\n**提出**：2026-12-11 10:13，杨家宁（附未接记录列表截图）\n\n**现象**：两条一样的主叫号码来电（截图示例 1054758823，内蒙归属地，被叫 15503502554，12-11 早），其中一条在平台显示、另一条不显示，未接记录列表查询不完整。\n\n**原始关键原话**：「两条一样的电话有一条在平台显示 一条不显示」",
       "project_full_name": "来电派单/400调度",
       "submitter": "杨家宁"
     },
@@ -437,27 +467,6 @@
       "body": "- **提出人**：周娟娟\n- **日期**：2026-11-27\n- **渠道**：单聊\n- **优先级建议**：P1-本周\n\n## 需求\n工程师 @小北 发行程后，小北的反馈中增加两项提醒：\n\n1. 同一终端用户下，**隐患任务分配中「待分配」的隐患任务**提醒\n2. 距离此终端用户**较近的、未被覆盖的终端用户**清单，并 @大区售后经理 提醒进行任务安排\n\n## 原话\n> 工程师@小北发行程后，小北可以反馈出来同一终端用户中：1.隐患任务分配中待分配的隐患任务，2。距离此终端用户中距离近的未覆盖的终端用户来@大区售后经理来提醒进行任务安排。",
       "project_full_name": "售后指挥大屏",
       "submitter": "周娟娟"
-    },
-    {
-      "id": "issue:chengfengsunce/dashboard:53",
-      "kind": "issue",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "[缺陷] 人卡分离检测工具v2.5卡号漏匹配：几十个卡号在neate日志中匹配不到轨迹",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/53",
-      "updated_at": "2026-12-11T02:28:18Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [
-        "硬件收敛/数据验证",
-        "P2-排期"
-      ],
-      "number": 53,
-      "created_at": "2026-12-11T02:28:18Z",
-      "body": "会话: 单聊（王海州）\n\n**提出**：2026-12-08 10:26，王海州（郭屯矿疑似人卡分离数据）\n\n**现象**：人卡分离检测工具 2.5 版判断逻辑疑似有问题——根据 Excel 表格里的工号去匹配人员信息表中的卡号，再通过卡号去 neate 日志找轨迹，系统前台、后台都有信息，但几十个卡号在日志里没找到轨迹。\n\n**原始关键原话**：「有几十个卡号没找到你得看一下咋回事了」\n\n**讨论进展**：金桥反馈可能是中间有心跳包但没有轨迹导致匹配不到，需进一步核实判定逻辑。",
-      "project_full_name": "硬件收敛/数据验证",
-      "submitter": "王海州"
     },
     {
       "id": "issue:chengfengsunce/dashboard:51",
