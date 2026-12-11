@@ -1,20 +1,98 @@
+const DEFAULT_SUMMARY = '这项需求已经处理完成。';
+const DEFAULT_TASK_TYPE = '需求设计';
+const DEFAULT_STAGE = '已完成';
+
 function escapeMarkdown(text) {
   return text.replace(/[\\`*_{}\[\]()<>#+!|~-]/g, character => '\\' + character);
 }
 
 function paragraphs(text) {
-  return escapeMarkdown(text).split(/\r?\n+|(?<=[。！？])(?=\S)/u).filter(Boolean).join('<br><br>');
+  return escapeMarkdown(text)
+    .split(/\r?\n\s*\r?\n/)
+    .map(paragraph => paragraph.split(/\r?\n/).map(line => line.trim()).filter(Boolean).join('<br>'))
+    .filter(Boolean)
+    .join('<br><br>');
+}
+
+const CARD_GAP = '<br><br>';
+const CARD_DIVIDER = '***';
+
+function stageFromTitle(title) {
+  const match = (title || '').match(/[（(]([^（）()]{1,20}阶段)[）)]/);
+  return match ? match[1].trim() : '';
+}
+
+function stripStage(text) {
+  return (text || '').replace(/[（(][^（）()]*阶段[）)]/g, '').replace(/[，,]\s*$/, '').trim();
+}
+
+function splitTitle(title) {
+  const text = (title || '').trim();
+  const match = text.match(/^(.{1,30})：(.+)$/);
+  return match ? { headline: stripStage(match[1]), subtitle: match[2] }
+    : { headline: stripStage(text), subtitle: '' };
+}
+
+function descriptionFromSubtitle(subtitle) {
+  return stripStage(subtitle);
+}
+
+function titleMarkup(title, prefix = '') {
+  const { headline } = splitTitle(title);
+  return `**${escapeMarkdown(prefix + headline)}**`;
+}
+
+function summaryMarkup(summary) {
+  const text = (summary || '').trim();
+  return paragraphs(text || DEFAULT_SUMMARY);
+}
+
+function entryMarkup(entry, prefix = '') {
+  const { subtitle } = splitTitle(entry.title);
+  const description = descriptionFromSubtitle(subtitle);
+  const taskType = (entry.task_type || '').trim() || DEFAULT_TASK_TYPE;
+  const stage = (entry.stage || '').trim() || stageFromTitle(entry.title) || DEFAULT_STAGE;
+  const meta = `任务类型：${escapeMarkdown(taskType)}<br>当前阶段：${escapeMarkdown(stage)}`;
+  const heading = [titleMarkup(entry.title, prefix), description ? escapeMarkdown(description) : '']
+    .filter(Boolean).join(CARD_GAP);
+  const summary = `**完成内容**${CARD_GAP}${summaryMarkup(entry.completion_summary)}`;
+  return [heading, CARD_DIVIDER, summary, CARD_DIVIDER, meta].join('\n\n');
+}
+
+function buildTextContent(entries) {
+  const divider = '---';
+  return entries.map((entry, index) => {
+    const { headline, subtitle } = splitTitle(entry.title);
+    const description = descriptionFromSubtitle(subtitle);
+    const taskType = (entry.task_type || '').trim() || DEFAULT_TASK_TYPE;
+    const stage = (entry.stage || '').trim() || stageFromTitle(entry.title) || DEFAULT_STAGE;
+    const summary = (entry.completion_summary || '').trim() || DEFAULT_SUMMARY;
+    return [
+      `${entries.length > 1 ? `${index + 1}. ` : ''}${headline}`,
+      description,
+      divider,
+      '完成内容',
+      summary,
+      divider,
+      `任务类型：${taskType}\n当前阶段：${stage}`,
+    ].filter(Boolean).join('\n\n');
+  }).join('\n\n');
+}
+
+export function buildCompletionCard(entries) {
+  const multiple = entries.length > 1;
+  const title = multiple ? `☑ ${entries.length} 项需求已完成` : `☑ 需求已完成｜${splitTitle(entries[0].title).headline}`;
+  const cardTitle = multiple ? `☑ ${entries.length} 项需求已完成` : '☑ 需求已完成';
+  const markdown = multiple
+    ? entries.map((entry, index) => entryMarkup(entry, `${index + 1}. `)).join('\n\n')
+    : entryMarkup(entries[0]);
+  return { title, cardTitle, markdown };
 }
 
 async function deliverGroup(env, headers, userId, entries, capabilities) {
-  const multiple = entries.length > 1;
-  const title = multiple ? `本次完成 ${entries.length} 项需求` : `已完成｜${entries[0].title}`;
-  const content = multiple
-    ? entries.map((entry, index) => `${index + 1}. ${entry.title}\n${entry.completion_summary || '这项需求已经处理完成。'}`).join('\n\n')
-    : entries[0].completion_summary || '这项需求已经处理完成。';
-  const markdown = multiple
-    ? [`<font sizeToken=common_h2_text_style__font_size>${title}</font>`, ...entries.map((entry, index) => `🔷 **${index + 1}. ${escapeMarkdown(entry.title)}**<br><br>${paragraphs(entry.completion_summary || '这项需求已经处理完成。')}`)].join('<br><br>')
-    : [`<font sizeToken=common_h2_text_style__font_size>${escapeMarkdown(entries[0].title)}</font>`, '🔷 **改好了什么**', paragraphs(content)].join('<br><br>');
+  const { title, cardTitle, markdown } = buildCompletionCard(entries);
+  const header = entries.length > 1 ? `☑ ${entries.length} 项需求已完成` : '☑ 需求已完成';
+  const content = [header, buildTextContent(entries)].join('\n\n');
   let warning;
   if (capabilities.cardUnavailable) {
     warning = '尚未开通互动卡片实例写权限（Card.Instance.Write），本次已用文字发送。';
@@ -24,7 +102,7 @@ async function deliverGroup(env, headers, userId, entries, capabilities) {
       body: JSON.stringify({
         cardTemplateId: env.DINGTALK_CARD_TEMPLATE_ID || '589420e2-c1e2-46ef-a5ed-b8728e654da9.schema',
         outTrackId: 'dashboard_completion_' + crypto.randomUUID(),
-        cardData: { cardParamMap: { title: multiple ? `✅ 已完成 ${entries.length} 项需求` : '✅ 需求已完成', markdown } },
+        cardData: { cardParamMap: { title: cardTitle, markdown } },
         imRobotOpenSpaceModel: {
           supportForward: true,
           lastMessageI18n: { ZH_CN: title },
@@ -54,7 +132,7 @@ async function deliverGroup(env, headers, userId, entries, capabilities) {
   }
   const response = await fetch('https://api.dingtalk.com/v1.0/robot/oToMessages/batchSend', {
     method: 'POST', headers,
-    body: JSON.stringify({ robotCode: env.DINGTALK_ROBOT_CODE, userIds: [userId], msgKey: 'sampleText', msgParam: JSON.stringify({ content: `${title}\n\n${content}` }) }),
+    body: JSON.stringify({ robotCode: env.DINGTALK_ROBOT_CODE, userIds: [userId], msgKey: 'sampleText', msgParam: JSON.stringify({ content }) }),
   });
   const result = await response.json();
   if (!response.ok || !result.processQueryKey) throw new Error('钉钉机器人未接受通知，请检查消息长度、机器人编码和消息发送权限。');
