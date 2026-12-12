@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:10:12Z",
+  "generated_at": "2026-12-12T10:31:50Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-11T08:42:26Z",
+      "updated_at": "2026-12-11T20:10:14Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "630e0d517f5909b344e3db8e5e9a421b5b22530a",
+            "sha": "da6b61cd78222714c405b3a8360995e3d07c84db",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 82596,
-                "sha": "35fcce5211c286a5a902320a4dc8d63e3fb693ab",
+                "size": 83042,
+                "sha": "034195af914b1aaed505c209a438e84d039554f8",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -180,6 +180,25 @@
     }
   ],
   "items": [
+    {
+      "id": "issue:chengfengsunce/dashboard:60",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "同一通电话被重复推送，缺陷修复",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/60",
+      "updated_at": "2026-12-12T04:48:07Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 60,
+      "created_at": "2026-12-12T04:30:31Z",
+      "body": "本轮修复小结：\r\n\r\n根因 ：400 平台列表给录音路径加了日期目录前缀，导致令旗兵识别为多通电话\r\n修复 ：改为按 文件名主体 比对——目录前缀变化不再误判，走原地更新；",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "刘亚红",
+      "completion_summary": ""
+    },
     {
       "id": "issue:chengfengsunce/dashboard:53",
       "kind": "issue",
@@ -1418,9 +1437,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 61,
+    "items": 62,
     "commits": 2,
-    "issues": 59,
+    "issues": 60,
     "pull_requests": 0,
     "releases": 0
   }
