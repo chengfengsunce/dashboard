@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:39:36Z",
+  "generated_at": "2026-12-14T08:11:20Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-13T16:26:58Z",
+      "updated_at": "2026-12-14T06:39:37Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "3cb51b789ae0b04fe1d36ed2eb2d35e13e7e56ed",
+            "sha": "9280283f3cfbd264ff27d8bd6286ad077e90193b",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 83968,
-                "sha": "02ab09861e3688943e988cf888fee21002d7e6fc",
+                "size": 84809,
+                "sha": "d34594b06a81c597b9ed54cd2df9540df85e951d",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -180,6 +180,42 @@
     }
   ],
   "items": [
+    {
+      "id": "issue:chengfengsunce/dashboard:63",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "原始信息中，如果带有关键字“”巡检发现“”，则提交cmmp中的来源就写巡检发现，否者就是默认客户上报",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/63",
+      "updated_at": "2026-12-14T08:10:45Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 63,
+      "created_at": "2026-12-14T07:03:18Z",
+      "body": "",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "杨家宁"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:62",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "钉钉是谁发给令旗兵，写上谁报修",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/62",
+      "updated_at": "2026-12-14T08:10:41Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 62,
+      "created_at": "2026-12-14T07:02:10Z",
+      "body": "",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "杨家宁"
+    },
     {
       "id": "issue:chengfengsunce/dashboard:61",
       "kind": "issue",
@@ -1456,9 +1492,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 63,
+    "items": 65,
     "commits": 2,
-    "issues": 61,
+    "issues": 63,
     "pull_requests": 0,
     "releases": 0
   }
