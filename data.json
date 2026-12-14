@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:26:57Z",
+  "generated_at": "2026-12-14T06:39:36Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-13T02:20:43Z",
+      "updated_at": "2026-12-13T16:26:58Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "ad49e7b2940a443c1b623bca396271950076a4c1",
+            "sha": "3cb51b789ae0b04fe1d36ed2eb2d35e13e7e56ed",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 83968,
-                "sha": "5e06b2ffc1646f800701008580cdaac8301fc205",
+                "sha": "02ab09861e3688943e988cf888fee21002d7e6fc",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -180,6 +180,25 @@
     }
   ],
   "items": [
+    {
+      "id": "issue:chengfengsunce/dashboard:61",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "最近几条我看影响写的都不是很合理 有的没写",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/61",
+      "updated_at": "2026-12-14T02:14:17Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 61,
+      "created_at": "2026-12-14T02:14:13Z",
+      "body": "统一的影响定义 + 允许合理推断 + 输出校验，改为整理理解后，输出影响，进一步放宽大模型的自主权",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "杨家宁",
+      "completion_summary": ""
+    },
     {
       "id": "issue:chengfengsunce/dashboard:60",
       "kind": "issue",
@@ -1437,9 +1456,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 62,
+    "items": 63,
     "commits": 2,
-    "issues": 60,
+    "issues": 61,
     "pull_requests": 0,
     "releases": 0
   }
