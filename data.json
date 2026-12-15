@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:46:45Z",
+  "generated_at": "2026-12-15T06:11:24Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-14T08:11:21Z",
+      "updated_at": "2026-12-15T06:11:10Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,14 +20,14 @@
         "branches": [
           {
             "name": "main",
-            "sha": "60135ccafe06c8443d207e1daefd7625fbf825ea",
+            "sha": "a27cf1c24d34606ed5e72d6d554d0cff87bfe052",
             "protected": false,
             "truncated": false,
             "entries": [
               {
                 "path": ".github/workflows/sync.yml",
-                "size": 1351,
-                "sha": "f8911d1e75c68eb2603908f4a8010cc84a5e8aca",
+                "size": 1407,
+                "sha": "0425c9924aad25bfb5bf8c8e78c3fc0e7c2776a5",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/.github/workflows/sync.yml"
               },
               {
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 86218,
-                "sha": "6945895e9855922df670e6d9627cbc6fe8f4e061",
+                "size": 88655,
+                "sha": "bd75ec56ac362d9a67951bcec72d251ab1069c61",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -68,8 +68,8 @@
               },
               {
                 "path": "index.html",
-                "size": 72291,
-                "sha": "66f80393a4dae13c4942aa4646aa177af0747be1",
+                "size": 72581,
+                "sha": "32a28322bd4054eaa934f9c212ead5a1465f8770",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/index.html"
               },
               {
@@ -180,6 +180,53 @@
     }
   ],
   "items": [
+    {
+      "id": "commit:chengfengsunce/dashboard:a27cf1c24d34",
+      "kind": "commit",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "fix: keep newly submitted requirements visible and sync issue events",
+      "html_url": "https://github.com/chengfengsunce/dashboard/commit/a27cf1c24d34606ed5e72d6d554d0cff87bfe052",
+      "updated_at": "2026-12-15T06:11:05Z",
+      "actor": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:68",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "2. 矿名找不到、可能落到其他大区",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/68",
+      "updated_at": "2026-12-15T05:16:34Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 68,
+      "created_at": "2026-12-15T05:16:34Z",
+      "body": "2. 矿名找不到、可能落到其他大区",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "赵玉帅"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:67",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "同矿重复报行程",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/67",
+      "updated_at": "2026-12-15T05:16:05Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 67,
+      "created_at": "2026-12-15T05:16:05Z",
+      "body": "1. 同矿重复报行程：同一工程师、同一矿，上一条已报离矿后，当天再次到矿就更新原行程，不另建一条；保留原到矿时间，更新系统名称和维护类型，之后再报离矿时更新这条行程的离矿时间。12 月 14 日离矿、12 月 15 日再到矿，算独立新行程。如果上一条还没报离矿，则拦截新行程，并提醒先核对或结束已有行",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "赵玉帅"
+    },
     {
       "id": "issue:chengfengsunce/dashboard:66",
       "kind": "issue",
@@ -1556,9 +1603,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 68,
-    "commits": 2,
-    "issues": 66,
+    "items": 71,
+    "commits": 3,
+    "issues": 68,
     "pull_requests": 0,
     "releases": 0
   }
