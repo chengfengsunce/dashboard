@@ -529,7 +529,7 @@
       }
     }
 
-    async function refreshIssuesFromGitHub() {
+    async function refreshIssuesFromGitHub(recentlyCreatedIssue) {
       try {
         const data = [];
         let page = 1;
@@ -541,7 +541,9 @@
           if (batch.length < 100) break;
           page += 1;
         }
-        allItems = [...allItems.filter(item => item.repo_full_name !== repository || item.kind === 'commit'), ...data.filter(issue => !issue.pull_request).map(issue => normalizeIssue({...issue, kind:'issue', repo_full_name:repository}))];
+        const refreshedIssues = data.filter(issue => !issue.pull_request).map(issue => normalizeIssue({...issue, kind:'issue', repo_full_name:repository}));
+        allItems = [...allItems.filter(item => item.repo_full_name !== repository || item.kind === 'commit'), ...refreshedIssues];
+        if (recentlyCreatedIssue && !refreshedIssues.some(issue => issueNumber(issue) === issueNumber(recentlyCreatedIssue))) allItems.unshift(recentlyCreatedIssue);
         applyProjectFilter();
         document.getElementById('sync-label').textContent = '需求列表已更新';
         render();
@@ -853,7 +855,8 @@
         const response = await fetch(new URL('/api/issues', issueApiBaseUrl), {method:'POST', body:payload});
         const result = await response.json();
         if (!response.ok) throw new Error(result.error || '提交失败，请稍后重试。');
-        allItems.unshift(normalizeIssue({kind:'issue', repo_full_name:repository, number:result.number, title, project_full_name:project, submitter, state:'open', created_at:result.created_at, updated_at:result.updated_at, html_url:result.url, labels:[]}));
+        const createdIssue = normalizeIssue({kind:'issue', repo_full_name:repository, number:result.number, title, project_full_name:project, submitter, state:'open', created_at:result.created_at, updated_at:result.updated_at, html_url:result.url, labels:[]});
+        allItems.unshift(createdIssue);
         selectedRepositories.add(project);
         filter = 'open';
         document.querySelectorAll('[data-filter]').forEach(button => button.classList.toggle('active', button.dataset.filter === filter));
@@ -865,7 +868,7 @@
         attachmentFiles.splice(0).forEach(({url}) => URL.revokeObjectURL(url));
         document.getElementById('attachments').replaceChildren();
         document.getElementById('sync-label').textContent = `需求 #${result.number} 已提交`;
-        await refreshIssuesFromGitHub();
+        await refreshIssuesFromGitHub(createdIssue);
       } catch (error) {
         formNote.textContent = error.message || '提交失败，请稍后重试。';
       } finally {
