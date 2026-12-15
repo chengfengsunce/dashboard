@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:11:24Z",
+  "generated_at": "2026-12-15T06:21:10Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-15T06:11:10Z",
+      "updated_at": "2026-12-15T06:11:25Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "a27cf1c24d34606ed5e72d6d554d0cff87bfe052",
+            "sha": "c97b043729307c256def534c7c445b47721d1752",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 88655,
-                "sha": "bd75ec56ac362d9a67951bcec72d251ab1069c61",
+                "size": 90921,
+                "sha": "717aeb61a39d2b3812bbcf324c27007902bbd98c",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -181,15 +181,23 @@
   ],
   "items": [
     {
-      "id": "commit:chengfengsunce/dashboard:a27cf1c24d34",
-      "kind": "commit",
+      "id": "issue:chengfengsunce/dashboard:67",
+      "kind": "issue",
       "repo": "dashboard",
       "repo_full_name": "chengfengsunce/dashboard",
       "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "fix: keep newly submitted requirements visible and sync issue events",
-      "html_url": "https://github.com/chengfengsunce/dashboard/commit/a27cf1c24d34606ed5e72d6d554d0cff87bfe052",
-      "updated_at": "2026-12-15T06:11:05Z",
-      "actor": "chengfengsunce"
+      "title": "同矿重复报行程",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/67",
+      "updated_at": "2026-12-15T06:21:05Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 67,
+      "created_at": "2026-12-15T05:16:05Z",
+      "body": "1. 同矿重复报行程：同一工程师、同一矿，上一条已报离矿后，当天再次到矿就更新原行程，不另建一条；保留原到矿时间，更新系统名称和维护类型，之后再报离矿时更新这条行程的离矿时间。12 月 14 日离矿、12 月 15 日再到矿，算独立新行程。如果上一条还没报离矿，则拦截新行程，并提醒先核对或结束已有行",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "赵玉帅",
+      "completion_summary": ""
     },
     {
       "id": "issue:chengfengsunce/dashboard:68",
@@ -199,33 +207,27 @@
       "repo_url": "https://github.com/chengfengsunce/dashboard",
       "title": "2. 矿名找不到、可能落到其他大区",
       "html_url": "https://github.com/chengfengsunce/dashboard/issues/68",
-      "updated_at": "2026-12-15T05:16:34Z",
-      "state": "open",
+      "updated_at": "2026-12-15T06:20:58Z",
+      "state": "closed",
       "actor": "chengfengsunce",
       "labels": [],
       "number": 68,
       "created_at": "2026-12-15T05:16:34Z",
       "body": "2. 矿名找不到、可能落到其他大区",
       "project_full_name": "chengfengsunce/dashboard",
-      "submitter": "赵玉帅"
+      "submitter": "赵玉帅",
+      "completion_summary": ""
     },
     {
-      "id": "issue:chengfengsunce/dashboard:67",
-      "kind": "issue",
+      "id": "commit:chengfengsunce/dashboard:a27cf1c24d34",
+      "kind": "commit",
       "repo": "dashboard",
       "repo_full_name": "chengfengsunce/dashboard",
       "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "同矿重复报行程",
-      "html_url": "https://github.com/chengfengsunce/dashboard/issues/67",
-      "updated_at": "2026-12-15T05:16:05Z",
-      "state": "open",
-      "actor": "chengfengsunce",
-      "labels": [],
-      "number": 67,
-      "created_at": "2026-12-15T05:16:05Z",
-      "body": "1. 同矿重复报行程：同一工程师、同一矿，上一条已报离矿后，当天再次到矿就更新原行程，不另建一条；保留原到矿时间，更新系统名称和维护类型，之后再报离矿时更新这条行程的离矿时间。12 月 14 日离矿、12 月 15 日再到矿，算独立新行程。如果上一条还没报离矿，则拦截新行程，并提醒先核对或结束已有行",
-      "project_full_name": "chengfengsunce/dashboard",
-      "submitter": "赵玉帅"
+      "title": "fix: keep newly submitted requirements visible and sync issue events",
+      "html_url": "https://github.com/chengfengsunce/dashboard/commit/a27cf1c24d34606ed5e72d6d554d0cff87bfe052",
+      "updated_at": "2026-12-15T06:11:05Z",
+      "actor": "chengfengsunce"
     },
     {
       "id": "issue:chengfengsunce/dashboard:66",
