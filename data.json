@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:42:04Z",
+  "generated_at": "2026-12-16T09:26:37Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-15T06:21:11Z",
+      "updated_at": "2026-12-15T22:42:05Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "be4e5ae80c847bf8b4cd11d711e2439ebfb92037",
+            "sha": "3001cb77d091ca4d0e5e0b0cc8cb07be160e0e5a",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 90989,
-                "sha": "f165049c866ab7369a743f89cd0e2cef11e280e1",
+                "sha": "94b01e4b477a8c027bc89f42ebbfd09dcfe9775c",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -180,6 +180,25 @@
     }
   ],
   "items": [
+    {
+      "id": "issue:chengfengsunce/dashboard:69",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "系统名被错误自动纠正",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/69",
+      "updated_at": "2026-12-16T09:26:29Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 69,
+      "created_at": "2026-12-16T09:26:24Z",
+      "body": "- 用户明确输入的系统名会保留；无法可靠匹配时标记“待核实”，不再用历史候选覆盖。\r\n- 与用户输入冲突的产品候选会判为无效。",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "杨家宁",
+      "completion_summary": ""
+    },
     {
       "id": "issue:chengfengsunce/dashboard:67",
       "kind": "issue",
@@ -1605,9 +1624,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 71,
+    "items": 72,
     "commits": 3,
-    "issues": 68,
+    "issues": 69,
     "pull_requests": 0,
     "releases": 0
   }
