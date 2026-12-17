@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:21:11Z",
+  "generated_at": "2026-12-17T22:57:23Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-17T14:38:23Z",
+      "updated_at": "2026-12-17T19:21:13Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "60e4fa97742045542b50eb2e34d20d99ed6bda23",
+            "sha": "8b1a3a0f2ac740aef0cd338bcf35f7f2eedd8661",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 92562,
-                "sha": "7380b63ac755521acae4353ce27353971b2a05c3",
+                "sha": "6df4fa4670a18ec659c67322164afedec2c8e4f5",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -619,17 +619,6 @@
       "project_full_name": "chengfengsunce/dashboard",
       "submitter": "赵金桥",
       "completion_summary": ""
-    },
-    {
-      "id": "commit:chengfengsunce/dashboard:c66b6594fd65",
-      "kind": "commit",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "feat: 调整完成通知卡片信息结构",
-      "html_url": "https://github.com/chengfengsunce/dashboard/commit/c66b6594fd65e610019693bdc1def0024ddfdac1",
-      "updated_at": "2026-12-11T08:42:03Z",
-      "actor": "chengfengsunce"
     },
     {
       "id": "issue:chengfengsunce/dashboard:50",
@@ -1643,8 +1632,8 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 73,
-    "commits": 3,
+    "items": 72,
+    "commits": 2,
     "issues": 70,
     "pull_requests": 0,
     "releases": 0
