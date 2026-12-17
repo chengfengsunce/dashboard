@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:36:41Z",
+  "generated_at": "2026-12-17T09:19:01Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-17T01:17:57Z",
+      "updated_at": "2026-12-17T07:36:42Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "b1b0bf75b26aadd6201eb4d8d090f68daaa84d6b",
+            "sha": "c5522c1bf211a7533e4cbfe644b6179cf9700e36",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 91843,
-                "sha": "73274e5cfa5079aa2b83da7a07a3f55f80b7d8db",
+                "sha": "1aafd675dd13af26655d913764cf51d0b7e625fd",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -180,6 +180,25 @@
     }
   ],
   "items": [
+    {
+      "id": "issue:chengfengsunce/dashboard:70",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "服务记录里面，销售资料弹窗不显示销售信息 bug 的修复",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/70",
+      "updated_at": "2026-12-17T09:18:50Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 70,
+      "created_at": "2026-12-17T09:18:45Z",
+      "body": "",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "周娟娟",
+      "completion_summary": ""
+    },
     {
       "id": "issue:chengfengsunce/dashboard:69",
       "kind": "issue",
@@ -1624,9 +1643,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 72,
+    "items": 73,
     "commits": 3,
-    "issues": 69,
+    "issues": 70,
     "pull_requests": 0,
     "releases": 0
   }
