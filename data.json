@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:28:14Z",
+  "generated_at": "2026-12-19T18:42:14Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-19T08:25:13Z",
+      "updated_at": "2026-12-19T14:28:15Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "d428b066b30b30892b33b57a73ae3bc1b703dd54",
+            "sha": "c63ea395128f869f976ab8201371c80eab4d52da",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 92071,
-                "sha": "de494738cc97741b34745670340a9ed13911d404",
+                "sha": "dc4f42e93e82d365a77016e85fc30d5da7a5643d",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -255,17 +255,6 @@
       "project_full_name": "chengfengsunce/dashboard",
       "submitter": "赵玉帅",
       "completion_summary": ""
-    },
-    {
-      "id": "commit:chengfengsunce/dashboard:a27cf1c24d34",
-      "kind": "commit",
-      "repo": "dashboard",
-      "repo_full_name": "chengfengsunce/dashboard",
-      "repo_url": "https://github.com/chengfengsunce/dashboard",
-      "title": "fix: keep newly submitted requirements visible and sync issue events",
-      "html_url": "https://github.com/chengfengsunce/dashboard/commit/a27cf1c24d34606ed5e72d6d554d0cff87bfe052",
-      "updated_at": "2026-12-15T06:11:05Z",
-      "actor": "chengfengsunce"
     },
     {
       "id": "issue:chengfengsunce/dashboard:66",
@@ -1632,8 +1621,8 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 72,
-    "commits": 2,
+    "items": 71,
+    "commits": 1,
     "issues": 70,
     "pull_requests": 0,
     "releases": 0
