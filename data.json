@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:53:29Z",
+  "generated_at": "2026-12-24T02:16:43Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-23T20:41:40Z",
+      "updated_at": "2026-12-24T00:53:31Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "d0d1ba1ea67f2b08195d1d2711c2a13f7618243d",
+            "sha": "89902fd784804265051ebccbd765c8ae3f698858",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 91554,
-                "sha": "323f29897fc2309436c1dcfba22df8f51f0a3d36",
+                "sha": "d840e3c4dc656513b1264089620f98e97859081c",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -180,6 +180,25 @@
     }
   ],
   "items": [
+    {
+      "id": "issue:chengfengsunce/dashboard:71",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "这个停产的系统选择之后无法保存的问题，令旗兵",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/71",
+      "updated_at": "2026-12-24T02:16:31Z",
+      "state": "closed",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 71,
+      "created_at": "2026-12-24T02:16:25Z",
+      "body": "",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "杨家宁",
+      "completion_summary": ""
+    },
     {
       "id": "issue:chengfengsunce/dashboard:70",
       "kind": "issue",
@@ -1621,9 +1640,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 71,
+    "items": 72,
     "commits": 1,
-    "issues": 70,
+    "issues": 71,
     "pull_requests": 0,
     "releases": 0
   }
