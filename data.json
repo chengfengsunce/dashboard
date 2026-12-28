@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:00:09Z",
+  "generated_at": "2026-12-28T06:28:49Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-28T04:58:24Z",
+      "updated_at": "2026-12-28T06:00:10Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "3af7edf62168b6b854c1dc3355891cd2acaa3222",
+            "sha": "63b525d1950a3aedd75aba467eff196ee797ff7a",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 92265,
-                "sha": "2b8daae8ec964eb1911c9acbeb9a4bdcbf10655c",
+                "size": 93110,
+                "sha": "c843e874a6b4ebc7d969702206cd4689c38b2e86",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -188,15 +188,18 @@
       "repo_url": "https://github.com/chengfengsunce/dashboard",
       "title": "平台、群卡和建单页查询系统及展示数据的逻辑不一致，导致系统选不了、故障内容对不上",
       "html_url": "https://github.com/chengfengsunce/dashboard/issues/72",
-      "updated_at": "2026-12-28T05:59:52Z",
-      "state": "open",
+      "updated_at": "2026-12-28T06:28:34Z",
+      "state": "closed",
       "actor": "chengfengsunce",
       "labels": [],
       "number": 72,
       "created_at": "2026-12-28T05:59:52Z",
       "body": "补齐了查询回退和缓存共享、修正型号匹配及文字报修展示，并防止旧页面覆盖新内容",
       "project_full_name": "chengfengsunce/dashboard",
-      "submitter": "杨家宁"
+      "submitter": "杨家宁",
+      "completion_summary": "补齐了查询回退和缓存共享、修正型号匹配及文字报修展示，并防止旧页面覆盖新内容",
+      "completion_draft": "补齐了查询回退和缓存共享、修正型号匹配及文字报修展示，并防止旧页面覆盖新内容",
+      "completion_draft_updated_at": "2026-12-28T06:28:33.976Z"
     },
     {
       "id": "issue:chengfengsunce/dashboard:71",
