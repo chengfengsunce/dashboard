@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:58:22Z",
+  "generated_at": "2026-12-28T06:00:09Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-27T23:53:25Z",
+      "updated_at": "2026-12-28T04:58:24Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "385e9fc460cc1755170e2bf92419886f1b5b620f",
+            "sha": "3af7edf62168b6b854c1dc3355891cd2acaa3222",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 92265,
-                "sha": "204a819ce0828e698b199cca45d34d88bc057346",
+                "sha": "2b8daae8ec964eb1911c9acbeb9a4bdcbf10655c",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -180,6 +180,24 @@
     }
   ],
   "items": [
+    {
+      "id": "issue:chengfengsunce/dashboard:72",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "平台、群卡和建单页查询系统及展示数据的逻辑不一致，导致系统选不了、故障内容对不上",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/72",
+      "updated_at": "2026-12-28T05:59:52Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [],
+      "number": 72,
+      "created_at": "2026-12-28T05:59:52Z",
+      "body": "补齐了查询回退和缓存共享、修正型号匹配及文字报修展示，并防止旧页面覆盖新内容",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "杨家宁"
+    },
     {
       "id": "issue:chengfengsunce/dashboard:71",
       "kind": "issue",
@@ -1640,9 +1658,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 72,
+    "items": 73,
     "commits": 1,
-    "issues": 71,
+    "issues": 72,
     "pull_requests": 0,
     "releases": 0
   }
