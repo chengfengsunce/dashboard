@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:26:37Z",
+  "generated_at": "2026-12-31T13:41:25Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-31T03:26:02Z",
+      "updated_at": "2026-12-31T11:26:39Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "13d07b0e8779d57eab3faf7b16fadad4117b3d3b",
+            "sha": "9536a062e979059d9c81fce6a1e6855faa66eb93",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -45,7 +45,7 @@
               {
                 "path": "data.json",
                 "size": 94669,
-                "sha": "0aca74f5b3fd338afebe12956627d11ca37459c5",
+                "sha": "4628aac10c4cd246b6c0316fcc26adebe8944e98",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -180,6 +180,69 @@
     }
   ],
   "items": [
+    {
+      "id": "issue:chengfengsunce/dashboard:76",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "行程记录在大区群内持续保留且可搜索，方便年底核对数据",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/76",
+      "updated_at": "2026-12-31T13:41:18Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P2-排期"
+      ],
+      "number": 76,
+      "created_at": "2026-12-31T13:41:18Z",
+      "body": "- **提出人**：赵玉帅\n- **日期**：2026-12-31 17:41\n- **渠道**：钉钉群「小北功能测试」\n- **需求原话**：「3可以在大群里搜索，持续保留，方便年底核对数据」\n\n### 需求明细\n1. 正式行程报备记录在大区工作群内持续保留，不被自动清理或因撤回原消息而消失。\n2. 支持在群聊搜索中按矿名、工程师姓名、时间等关键词检索到历史行程卡片/记录，满足年底核对数据场景。\n\n### 当前状态\n待评估排期",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:75",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "小北行程卡片支持转发",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/75",
+      "updated_at": "2026-12-31T13:41:16Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P2-排期"
+      ],
+      "number": 75,
+      "created_at": "2026-12-31T13:41:16Z",
+      "body": "- **提出人**：赵玉帅\n- **日期**：2026-12-31 17:41\n- **渠道**：钉钉群「小北功能测试」\n- **需求原话**：「2卡片信息设置可以转发」\n\n### 需求明细\n小北推送的行程卡片（待报备、行程冲突、已结束等）支持直接转发给其他同事或会话，方便协调处理冲突行程、代补离矿或转发核对。\n\n### 当前状态\n待评估排期",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:74",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "小北行程异常/冲突提醒需同步到群卡片，不能仅发私信",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/74",
+      "updated_at": "2026-12-31T13:41:13Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P1-本周"
+      ],
+      "number": 74,
+      "created_at": "2026-12-31T13:41:13Z",
+      "body": "- **提出人**：赵玉帅\n- **日期**：2026-12-31 17:41\n- **渠道**：钉钉群「小北功能测试」\n- **需求原话**：「1，他群里更新了行程，我不看私信，我不知道我的行程有问题」\n\n### 需求明细\n1. 行程发生更新、校验不通过或存在冲突时，结果不能只推送给工程师私信；群内行程卡片本身要同步更新状态/异常标识，让工程师在群里就能直接看到行程有问题。\n2. 群里已发出的正式/待确认卡片与私信中的最新状态保持一致，避免「群里一张卡、私信另一套状态」。\n\n### 当前状态\n待评估排期",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
     {
       "id": "issue:chengfengsunce/dashboard:73",
       "kind": "issue",
@@ -1682,9 +1745,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 74,
+    "items": 77,
     "commits": 1,
-    "issues": 73,
+    "issues": 76,
     "pull_requests": 0,
     "releases": 0
   }
