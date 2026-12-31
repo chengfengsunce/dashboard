@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:41:25Z",
+  "generated_at": "2026-12-31T13:41:44Z",
   "owner": "chengfengsunce",
   "sync_scope": "public-only",
   "skipped_repositories": [],
@@ -11,7 +11,7 @@
       "description": null,
       "language": "HTML",
       "stargazers_count": 0,
-      "updated_at": "2026-12-31T11:26:39Z",
+      "updated_at": "2026-12-31T13:41:27Z",
       "private": false,
       "default_branch": "main",
       "source": {
@@ -20,7 +20,7 @@
         "branches": [
           {
             "name": "main",
-            "sha": "9536a062e979059d9c81fce6a1e6855faa66eb93",
+            "sha": "458a7a4261781236806c74770ca619921f59e623",
             "protected": false,
             "truncated": false,
             "entries": [
@@ -44,8 +44,8 @@
               },
               {
                 "path": "data.json",
-                "size": 94669,
-                "sha": "4628aac10c4cd246b6c0316fcc26adebe8944e98",
+                "size": 98445,
+                "sha": "6c141514f0d14d80568f16d0795341f6c8fd7197",
                 "raw_url": "https://raw.githubusercontent.com/chengfengsunce/dashboard/main/data.json"
               },
               {
@@ -180,6 +180,69 @@
     }
   ],
   "items": [
+    {
+      "id": "issue:chengfengsunce/dashboard:79",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 钉钉消息重新编辑/撤回后群内行程卡片不同步，报错卡片归属混淆",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/79",
+      "updated_at": "2026-12-31T13:41:26Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P2-排期"
+      ],
+      "number": 79,
+      "created_at": "2026-12-31T13:41:26Z",
+      "body": "- **提出人**：赵玉帅\n- **日期**：2026-12-31 17:21–17:27\n- **渠道**：钉钉群「小北功能测试」（附 3 张截图）\n\n### 现象明细\n1. **重新编辑消息不同步**：赵玉帅通过钉钉「重新编辑」修改已发报备（碓臼沟到矿时间 14:20 改为 16:20），编辑历史已变，但群里机器人卡片未按新内容更新，用户反馈「重新编辑已发的信息不行」。\n2. **报错卡片与当前发送内容对不上**：发送碓臼沟报备时，群里弹出的冲突卡片内容却是上一条「尚国旗·野川煤业（09:00–15:10）」的卡片，且卡片底部显示「最后更新于 12月31日 17:22 · 尚国旗」，导致用户误以为「这个行程（09:00-15:10）正确，新发的碓臼沟报错了」，难以判断到底哪条行程冲突。\n3. **撤回原消息后群卡片不消失**：撤回报备原消息后，小柚发出的行程/冲突卡片仍挂在群里（截图确认「你撤回了一条消息」但卡片还在）。赵金桥说明当前机制需手动点「作废行程」才会取消。用户反馈「我重新编辑和撤回后，群里这条信息还是不能掉的」。\n\n### 期望\n- 冲突卡片标题/正文首行明确展示**本次被拦截的行程**（矿名+到矿时间），再列出冲突对象，避免张冠李戴。\n- 评估支持「重新编辑同步更新卡片」或给出明确引导；撤回原始报备消息时联动撤回/作废对应的未确认卡片（正式台账卡按需求另定保留规则）。\n\n### 当前状态\n待排查评估",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:78",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 群内报备简称/空格匹配异常、客户补全不续上下文及跨消息系统名串单",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/78",
+      "updated_at": "2026-12-31T13:41:23Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P1-本周"
+      ],
+      "number": 78,
+      "created_at": "2026-12-31T13:41:23Z",
+      "body": "- **提出人**：赵玉帅\n- **日期**：2026-12-31 17:11–17:30\n- **渠道**：钉钉群「小北功能测试」（附截图）\n\n### 现象明细\n1. **简称+系统词反复命中旧已结束卡片**：赵玉帅发 `@小柚 赵家寨 定位`（含加空格版本，共测多次），均返回其 2026-12-22 已结束的旧卡片（XC202612221030，KJ1090矿用智能打钻管理系统），未新建定位系统行程；而赵金桥 17:16 发同样 `@小柚 赵家寨 定位` 可正常生成 KJ1626J 人员精确定位待报备卡片。补充「赵家寨煤矿」及完整全称「河南省新郑煤电有限责任公司赵家寨煤矿」（含引用回复）后，仍返回那张 12-22 旧卡片。\n2. **自然语言报备与上下文断裂**：发「赵家寨，定位，赵玉帅，12月30日10点到，今天11点离矿」提示「未确认客户，请补充客户全名后再试」，但随后单独回复客户全称时未沿用前一条的时间/系统上下文，而是触发了旧卡片查询。\n3. **空格分隔规则困惑**：「赵家寨 定位」（1个空格）多次失败，「铂龙  广播」成功；用户连续追问「我加空格了呀」「需要加2个空格吗？」「空格是空2个格吗」。需统一兼容 1 个或多个空格/逗号等分隔符，并在报错时给出可直接复制的正确格式提示。\n4. **跨消息系统名称串单**：17:21 报备尚国旗野川煤业「KJ795矿用排水集控系统」（09:00–15:10），生成卡片系统名称却串入上一条杨焕报备的「KT162(A)矿用无线通信系统（4G）」，并因此误报「时间重叠，请核对后再新建行程」。\n\n### 当前状态\n待排查修复",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
+    {
+      "id": "issue:chengfengsunce/dashboard:77",
+      "kind": "issue",
+      "repo": "dashboard",
+      "repo_full_name": "chengfengsunce/dashboard",
+      "repo_url": "https://github.com/chengfengsunce/dashboard",
+      "title": "[缺陷] 小北行程卡片编辑/作废权限报错及代工程师报备授权问题",
+      "html_url": "https://github.com/chengfengsunce/dashboard/issues/77",
+      "updated_at": "2026-12-31T13:41:20Z",
+      "state": "open",
+      "actor": "chengfengsunce",
+      "labels": [
+        "售后指挥大屏",
+        "P1-本周"
+      ],
+      "number": 77,
+      "created_at": "2026-12-31T13:41:20Z",
+      "body": "- **提出人**：赵玉帅\n- **日期**：2026-12-31 17:09–17:39\n- **渠道**：钉钉群「小北功能测试」（附 2 张截图及私信转发卡片）\n\n### 现象与需求\n1. **本人卡片鉴权报错**：赵玉帅点击自己名下的行程卡片（如彭庄 XC202612301700，卡片抬头为赵玉帅）的「编辑行程」和「作废行程」，右侧页面均提示「仅限行程本人或授权管理员操作」，无法编辑或作废。\n2. **代他人结束行程被拒**：报备「维护人员：杨焕」（口孜东煤矿 12月29日–12月30日）并填写离矿时间，返回「结束行程未完成：仅限本人或授权管理员操作」。\n3. **诉求**：\n   - 修复本人行程卡片点击编辑/作废却提示无权限的鉴权问题（排查链接 token 与操作人身份绑定逻辑）。\n   - 明确授权管理员机制并给测试/调度人员开权限；用户提出「我写工程师的名字行不」，希望支持在报备中指定维护人员姓名代报/代结束。\n\n### 当前状态\n待排查修复",
+      "project_full_name": "chengfengsunce/dashboard",
+      "submitter": "chengfengsunce"
+    },
     {
       "id": "issue:chengfengsunce/dashboard:76",
       "kind": "issue",
@@ -1745,9 +1808,9 @@
   ],
   "stats": {
     "repositories": 3,
-    "items": 77,
+    "items": 80,
     "commits": 1,
-    "issues": 76,
+    "issues": 79,
     "pull_requests": 0,
     "releases": 0
   }
